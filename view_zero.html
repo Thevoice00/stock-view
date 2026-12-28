@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>⭕ 前台無庫存清單 · 庫存報表 rerender-194149</title>
+<style>
+  :root {
+    --claude-coral: #d97757;
+    --claude-coral-dark: #b85a3d;
+    --claude-bg: #262624;
+    --claude-cream: #30302e;
+    --claude-border: #3f3f3c;
+    --claude-text: #f0efea;
+    --claude-muted: #a8a49c;
+    --claude-link: #7ab3e0;
+    --stock-zero-bg: #4a1d1d;
+    --stock-zero-fg: #fca5a5;
+    --stock-low-bg: #453306;
+    --stock-low-fg: #fcd34d;
+    --stock-mid-bg: #12351f;
+    --stock-mid-fg: #6ee7b7;
+    --stock-ok-fg: #f0efea;
+  }
+  * { box-sizing: border-box; }
+  .dash-tabs { display:flex; gap:4px; margin-bottom:20px; border-bottom:2px solid var(--claude-border); align-items:center; }
+  .dash-tabs .tab { padding:11px 22px; text-decoration:none; color:var(--claude-muted);
+    font-weight:500; font-size:15px; border-radius:8px 8px 0 0; }
+  .dash-tabs .tab:hover { background:rgba(255,255,255,0.05); }
+  .dash-tabs .tab.active { color:var(--claude-coral); border-bottom:3px solid var(--claude-coral);
+    margin-bottom:-2px; font-weight:600; }
+  .refresh-btn { margin-left:auto; background:var(--claude-coral); color:#fff; border:none;
+    padding:9px 18px; border-radius:8px; font-size:13.5px; font-weight:600; cursor:pointer;
+    font-family:inherit; display:inline-flex; align-items:center; gap:6px; }
+  .refresh-btn:hover { background:var(--claude-coral-dark); }
+  .refresh-btn:disabled { background:#4a4a47; cursor:wait; }
+  .refresh-btn .spinner { width:14px; height:14px; border:2px solid #fff; border-top-color:transparent;
+    border-radius:50%; display:none; animation:spin 0.8s linear infinite; }
+  .refresh-btn.busy .spinner { display:inline-block; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .refresh-hint { margin-left:10px; font-size:12px; color:var(--claude-muted); }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", sans-serif;
+    background: var(--claude-bg);
+    color: var(--claude-text);
+    line-height: 1.5;
+  }
+  .container {
+    max-width: 1760px;
+    margin: 0 auto;
+    padding: 20px 24px 48px;
+  }
+  header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--claude-border);
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .subtitle {
+    color: var(--claude-muted);
+    font-size: 14px;
+  }
+  .copy-btn {
+    background: var(--claude-coral);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s;
+    flex-shrink: 0;
+  }
+  .copy-btn:hover { background: var(--claude-coral-dark); }
+  .copy-btn.copied { background: #12351f; }
+  .badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 3px 10px;
+    background: #12351f;
+    color: #6ee7b7;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  
+  .erp-stamp {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 3px 10px;
+    background: #23324a;
+    color: #93b4f0;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .erp-stamp.stale {
+    background: #4a1d1d;
+    color: #fca5a5;
+    font-weight: 600;
+  }
+  
+  .pid-stamp {
+    display: inline-block; margin-left: 8px; padding: 3px 10px;
+    background: #3a3a37; color: #a8a49c; border-radius: 12px;
+    font-size: 12px; font-weight: 500;
+  }
+  .pid-stamp.fallback { background: #453306; color: #fcd34d; font-weight: 600; }
+
+  
+  .alert-banner {
+    border-radius: 10px; padding: 12px 16px; margin-bottom: 12px;
+    font-size: 14px; display: flex; gap: 10px; align-items: flex-start;
+  }
+  .alert-banner[hidden] { display: none; }
+  .alert-banner .ico { font-size: 18px; line-height: 1.3; }
+  .alert-banner.red    { background: #3f1d1d; border: 1px solid #7f2f2f; color: #fca5a5; }
+  .alert-banner.orange { background: #3d2a12; border: 1px solid #8a5a1f; color: #fdba74; }
+  .alert-banner.amber  { background: #3a3012; border: 1px solid #8a731f; color: #fcd34d; }
+  .alert-banner b { font-weight: 700; }
+
+  
+  .stock-fail-block { margin: 28px 0 8px; }
+  .stock-fail-table { margin-top: 4px; }
+  .pill-na {
+    display: inline-block; padding: 2px 9px; border-radius: 10px;
+    font-size: 12px; font-weight: 600; background: #3a3a37; color: #a8a49c;
+    border: 1px dashed #57574f;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .stat-card {
+    background: #30302e;
+    border: 1px solid var(--claude-border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .stat-label {
+    color: var(--claude-muted);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+  }
+  .stat-value {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1;
+  }
+  .stat-card.alert { border-left: 4px solid var(--claude-coral); }
+  .stat-card.alert .stat-value { color: var(--claude-coral); }
+  
+  a.stat-card.stat-link { display: block; color: inherit; text-decoration: none; cursor: pointer; transition: border-color .15s, background .15s, transform .15s; }
+  a.stat-card.stat-link:hover, a.stat-card.stat-link:focus-visible { border-color: var(--claude-coral); background: #383835; transform: translateY(-1px); outline: none; }
+  a.stat-card.stat-link.current { border-color: var(--claude-coral); box-shadow: 0 0 0 2px var(--claude-coral) inset; }
+  .stat-go { float: right; opacity: .55; text-transform: none; }
+  a.stat-card.stat-link:hover .stat-go { opacity: 1; }
+  .view-empty { padding: 40px; text-align: center; color: var(--claude-muted); border: 1px dashed var(--claude-border); border-radius: 12px; }
+  .view-back { color: var(--claude-coral); }
+
+  .section-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 40px 0 16px;
+  }
+  .section-heading h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .section-heading .count {
+    color: var(--claude-muted);
+    font-size: 14px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #30302e;
+    border-radius: 12px;
+    overflow: visible;  
+    border: 1px solid var(--claude-border);
+    font-size: 14px;
+    
+  }
+  
+  thead { background: var(--claude-cream); }
+  th {
+    text-align: left;
+    padding: 10px 10px;
+    font-weight: 600;
+    color: var(--claude-text);
+    border-bottom: 1px solid var(--claude-border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 10px 10px;
+    border-bottom: 1px solid var(--claude-border);
+    vertical-align: top;  
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:hover { background: var(--claude-cream); }
+  
+
+  .mono {
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 13px;
+    color: var(--claude-muted);
+  }
+
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  .norec { display: inline-block; padding: 1px 8px; border-radius: 4px; font-weight: 600; white-space: nowrap; border: 1px solid; }
+  .norec-can { background: #14324a; border-color: #2f6f9f; color: #9fd3ff; }
+  .norec-held { background: #43340f; border-color: #8a6d1d; color: #f5d37a; }
+  .norec-none { background: #2e2e2e; border-color: #555; color: #b5b5b5; }
+
+  .warn-block {
+    margin-top: 14px;
+    padding: 10px 8px 8px;
+    border: 1px solid #7f2f2f;
+    background: #3f1d1d;
+    border-radius: 10px;
+  }
+  .warn-header {
+    font-size: 13px;
+    font-weight: 600;
+    color: #fca5a5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4px;
+  }
+  .warn-total {
+    background: #7f2f2f;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1px 7px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .warn-sub {
+    font-size: 11px;
+    color: #fca5a5;
+    padding: 2px 4px 8px;
+    line-height: 1.4;
+  }
+  .warn-count {
+    font-size: 12px;
+    font-weight: 600;
+    color: #fca5a5;
+    background: #4a1d1d;
+    padding: 1px 7px;
+    border-radius: 10px;
+  }
+  
+  .warn-btn { margin: 2px 0; }
+  .warn-btn:hover { background: rgba(255,255,255,0.06); }
+  .warn-btn.active {
+    background: #4a1d1d;
+    box-shadow: inset 3px 0 0 #7f2f2f;
+  }
+  .warn-btn.active .warn-count { background: #7f2f2f; color: #fff; }
+
+  
+  .violation-block {
+    margin-top: 14px;
+    padding: 10px 8px 8px;
+    border: 1px solid #7f2f2f;
+    background: #3f1d1d;
+    border-radius: 10px;
+  }
+  .violation-header {
+    font-size: 13px;
+    font-weight: 600;
+    color: #fca5a5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4px;
+  }
+  .violation-total {
+    background: #7f2f2f;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1px 7px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .violation-sub {
+    font-size: 11px;
+    color: #fca5a5;
+    padding: 2px 4px 8px;
+    line-height: 1.4;
+  }
+  .violation-count {
+    font-size: 12px;
+    font-weight: 600;
+    color: #fca5a5;
+    background: #4a1d1d;
+    padding: 1px 7px;
+    border-radius: 10px;
+  }
+  .violation-btn { margin: 2px 0; }
+  .violation-btn:hover { background: rgba(255,255,255,0.08); }
+  .violation-btn.active {
+    background: #4a1d1d;
+    box-shadow: inset 3px 0 0 #7f2f2f;
+  }
+  .violation-btn.active .violation-count { background: #7f2f2f; color: #fff; }
+  
+
+  
+  .shortage-block {
+    margin-top: 14px;
+    padding: 10px 8px 8px;
+    border: 1px solid #9a4a12;
+    background: #3d2410;
+    border-radius: 10px;
+  }
+  .shortage-header {
+    font-size: 13px; font-weight: 600; color: #fdba74;
+    display: flex; align-items: center; justify-content: space-between; padding: 0 4px;
+  }
+  .shortage-total { background: #9a4a12; color: #fff; border-radius: 10px; padding: 1px 7px; font-size: 11px; font-weight: 600; }
+  .shortage-sub { font-size: 11px; color: #fdba74; padding: 2px 4px 8px; line-height: 1.4; }
+  .shortage-count { font-size: 12px; font-weight: 600; color: #fdba74; background: #4f2c10; padding: 1px 7px; border-radius: 10px; }
+  .shortage-btn { margin: 2px 0; }
+  .shortage-btn:hover { background: rgba(255,255,255,0.08); }
+  .shortage-btn.active { background: #4f2c10; box-shadow: inset 3px 0 0 #9a4a12; }
+  .shortage-btn.active .shortage-count { background: #9a4a12; color: #fff; }
+  
+  .short-badge {
+    display: inline-block; margin-top: 4px; padding: 1px 8px; border-radius: 4px;
+    background: #fff1e6; color: #b45309; border: 1px solid #f59e0b;
+    font-size: 11.5px; font-weight: 600; white-space: nowrap;
+  }
+
+  
+  
+  
+
+  .muted { color: var(--claude-muted); }
+
+  
+  .cat-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  .cat-sidebar {
+    background: #30302e;
+    border: 1px solid var(--claude-border);
+    border-radius: 12px;
+    padding: 8px;
+    position: sticky;
+    top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .sidebar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 12px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.15s;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--claude-text);
+  }
+  .sidebar-btn:hover { background: var(--claude-cream); }
+  .sidebar-btn.active {
+    background: var(--claude-cream);
+    box-shadow: inset 3px 0 0 var(--claude-coral);
+  }
+  .sidebar-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--claude-muted);
+  }
+  .sidebar-count { font-variant-numeric: tabular-nums; }
+  .sidebar-dot {
+    background: #3f1d1d;
+    color: #fca5a5;
+    border-radius: 10px;
+    padding: 1px 7px;
+    font-weight: 600;
+    font-size: 11px;
+  }
+
+  .cat-content {
+    min-width: 0;  
+  }
+  .content-panel {
+    background: #30302e;
+    border: 1px solid var(--claude-border);
+    border-radius: 12px;
+    overflow: clip;  
+  }
+  .content-panel[hidden] { display: none; }
+  .panel-header {
+    padding: 14px 20px;
+    background: var(--claude-cream);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+  }
+  .panel-count { color: var(--claude-muted); }
+
+  
+  
+  
+  .container { min-width: 1340px; }  
+
+  
+  .cat-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    background: var(--claude-cream);
+    color: var(--claude-muted);
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-right: 6px;
+  }
+  .cat-tag.cat-AIR  { background: #1e2f4a; color: #93b4f0; }  
+  .cat-tag.cat-COF  { background: #453306; color: #fcd34d; }  
+  .cat-tag.cat-KA   { background: #3d2a12; color: #fdba74; }  
+  .cat-tag.cat-GC   { background: #2f2440; color: #d8b4fe; }  
+  .cat-tag.cat-FY   { background: #12351f; color: #6ee7b7; }  
+  .cat-tag.cat-GIFT { background: #3a1f2e; color: #f9a8d4; }  
+  .cat-tag.cat-未分類 { background: #3a3a37; color: #a8a49c; }  
+
+  
+  .badge-low {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #3f1d1d;
+    color: #fca5a5;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  
+  
+
+  
+
+  
+  
+  
+
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--claude-border);
+    color: var(--claude-muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  
+  .eta-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 13px; color: var(--claude-muted); margin-bottom: 20px; }
+  .eta-bar .refresh-btn { margin-left: 0; }
+  .eta-warn { flex-basis: 100%; color: #facc15; }
+  .eta-past { color: #b9a3a0; }
+  .eta-note { color: #f0c674; }
+
+</style>
+<link rel="stylesheet" href="dash_table.css">
+</head>
+<body>
+<div class="container">
+  <nav class="dash-tabs"><a href="index.html" class="tab active">📊 庫存報表</a><a href="low_stock_warning.html" class="tab">⚠️ 總庫存預警</a></nav><div class="ro-bar" style="margin:14px 0;padding:10px 14px;border-left:4px solid #6fbf73;background:#262624;color:#ecebe6;font-size:14px;line-height:1.6">唯讀版・ERP 資料 2026-12-28 19:16・網頁產生 2026-12-28 21:39</div>
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  <header>
+    <div>
+      <h1>📦 庫存報表</h1>
+      <div class="subtitle">
+        Run ID: <span class="mono">rerender-194149</span> · Tab: <span class="mono">live</span> · 閾值 &lt; 5
+        <span class="erp-stamp" title="ERP 保留報表資料時間（超過 6 小時轉紅）">🗂 ERP 資料：2026-12-28 19:16</span><span class="pid-stamp" title="PID_master 來源：統一 master（月報+Min 合併版）">PID 來源：統一 master ✓</span>
+      </div>
+    </div>
+    
+  </header>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-label">總商品數</div>
+      <div class="stat-value">124</div>
+    </div>
+    <a href="view_low.html" class="stat-card stat-link alert" title="點開看分品線清單">
+      <div class="stat-label">低庫存（&lt;5）<span class="stat-go">→</span></div>
+      <div class="stat-value">45</div>
+    </a>
+    <a href="view_zero.html" class="stat-card stat-link current" title="點開看分品線清單">
+      <div class="stat-label">前台無庫存<span class="stat-go">→</span></div>
+      <div class="stat-value">5</div>
+    </a>
+    <div class="stat-card">
+      <div class="stat-label">參與活動中</div>
+      <div class="stat-value">124</div>
+    </div>
+    
+    <a href="view_shortage.html" class="stat-card stat-link" title="可補貨 = ERP 預留 − 蝦皮待出貨；待出貨資料 2026-12-28 19:17（36 筆訂單）· 點開看分品線清單">
+      <div class="stat-label">⛔ 缺貨（待出貨&gt;預留）<span class="stat-go">→</span></div>
+      <div class="stat-value">0</div>
+    </a>
+    <a href="low_stock_warning.html#hold" class="stat-card stat-link alert" title="ERP 貨品保留作業 01 倉可用數量；=0 見底、1–10 偏低；資料 2026-12-28 19:17 · 點開到預警頁的見底區（分品線）">
+      <div class="stat-label">🟥 可保留量見底（01倉=0）<span class="stat-go">→</span></div>
+      <div class="stat-value">74</div>
+    </a>
+    
+  </div>
+
+  <div class="eta-bar"><span id="eta-hint">補貨檔存檔 12-28 15:11・讀取 12-28 19:41</span></div>
+
+  
+
+  <div class="section-heading">
+    <h2>⭕ 前台無庫存清單（按品線分組）</h2>
+    <span class="count">蝦皮前台庫存 = 0 · 5 個商品 · 3 個品線 · 點左側品線切換 · <a href="index.html" class="view-back">← 回全部商品</a></span>
+  </div>
+  <div class="cat-layout">
+    <aside class="cat-sidebar"><button class="sidebar-btn active" data-cat="KA">
+          <span class="cat-tag cat-KA">KA</span>
+          <span class="sidebar-meta"><span class="sidebar-count">1</span><span class="sidebar-dot">1</span></span>
+        </button>
+<button class="sidebar-btn" data-cat="GC">
+          <span class="cat-tag cat-GC">GC</span>
+          <span class="sidebar-meta"><span class="sidebar-count">3</span><span class="sidebar-dot">3</span></span>
+        </button>
+<button class="sidebar-btn" data-cat="COF">
+          <span class="cat-tag cat-COF">COF</span>
+          <span class="sidebar-meta"><span class="sidebar-count">1</span><span class="sidebar-dot">1</span></span>
+        </button></aside>
+    <div class="cat-content"><section class="content-panel" data-cat="KA">
+          <div class="panel-header">
+            <span class="cat-tag cat-KA">KA</span>
+            <span class="panel-count">1 個商品</span> <span class="badge-low">低庫存 1</span>
+          </div>
+          <table class="dt fx stock-table"><colgroup><col style="width:226px"><col style="width:58px"><col style="width:58px"><col style="width:102px"><col style="width:64px"><col style="width:150px"><col style="width:126px"><col style="width:58px"><col style="width:60px"><col style="width:60px"><col style="width:56px"><col style="width:58px"></colgroup><thead><tr class="g"><th colspan="5">蝦皮</th><th colspan="5" class="gl">ERP（一個料號一行）</th><th colspan="2" class="gl">預計到貨</th></tr><tr><th>商品／規格</th><th class="n sortable" data-sort-key="stock" tabindex="0" aria-sort="none" title="蝦皮前台庫存。點擊排序：多→少、少→多、回預設"><span class="sort-arrow" aria-hidden="true">⇅</span>前台</th><th class="n" title="蝦皮待出貨件數（PID+規格ID 對應，按「更新」時一起抓）">待出貨</th><th title="可銷售＝扣掉鎖量後買家能買的數量；限時／平台＝被限時特賣、平台活動鎖住的量">鎖量</th><th class="n" title="蝦皮前台價格">售價</th><th class="gl">料號品名</th><th>料號</th><th class="n sortable" data-sort-key="reserve" tabindex="0" aria-sort="none" title="ERP 蝦皮保留報表的預留數量；多件組＝可賣幾組（預留÷每組件數）。排序時多料號商品取最低的料號。點擊排序：多→少、少→多、回預設"><span class="sort-arrow" aria-hidden="true">⇅</span>預留</th><th class="n" title="ERP 倉庫目前庫存；多件組＝可組幾組（庫存÷每組件數）">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n gl">日期</th><th class="n">數量</th></tr></thead><tbody class="pg" data-pid="57256229069" data-sort-stock="0" data-sort-reserve="1"><tr><td class="pname" title="規格 ID 440565354133"><b>HR2738/00</b><span class="nm" title="【PHILIPS 飛利浦】柳丁檸檬電動榨汁機(HR2738) | 廚房家電">柳丁檸檬電動榨汁機(HR2738)</span><small>PID 57256229069・原價 1,190</small></td><td class="n st red" title="已售完">0</td><td class="n zero">0</td><td class="lock"></td><td class="n ">688</td><td class="gl">HR2738/00榨汁機</td><td class="code">6838.H2738.146</td><td class="n ">1</td><td class="n ">13</td><td class="n hr" title="6838.H2738.146 可保留量見底：ERP 01 倉可用 0（預留 1）">0</td><td class="gl"></td><td></td></tr></tbody></table>
+        </section>
+<section class="content-panel" data-cat="GC" hidden>
+          <div class="panel-header">
+            <span class="cat-tag cat-GC">GC</span>
+            <span class="panel-count">3 個商品</span> <span class="badge-low">低庫存 3</span>
+          </div>
+          <table class="dt fx stock-table"><colgroup><col style="width:226px"><col style="width:58px"><col style="width:58px"><col style="width:102px"><col style="width:64px"><col style="width:150px"><col style="width:126px"><col style="width:58px"><col style="width:60px"><col style="width:60px"><col style="width:56px"><col style="width:58px"></colgroup><thead><tr class="g"><th colspan="5">蝦皮</th><th colspan="5" class="gl">ERP（一個料號一行）</th><th colspan="2" class="gl">預計到貨</th></tr><tr><th>商品／規格</th><th class="n sortable" data-sort-key="stock" tabindex="0" aria-sort="none" title="蝦皮前台庫存。點擊排序：多→少、少→多、回預設"><span class="sort-arrow" aria-hidden="true">⇅</span>前台</th><th class="n" title="蝦皮待出貨件數（PID+規格ID 對應，按「更新」時一起抓）">待出貨</th><th title="可銷售＝扣掉鎖量後買家能買的數量；限時／平台＝被限時特賣、平台活動鎖住的量">鎖量</th><th class="n" title="蝦皮前台價格">售價</th><th class="gl">料號品名</th><th>料號</th><th class="n sortable" data-sort-key="reserve" tabindex="0" aria-sort="none" title="ERP 蝦皮保留報表的預留數量；多件組＝可賣幾組（預留÷每組件數）。排序時多料號商品取最低的料號。點擊排序：多→少、少→多、回預設"><span class="sort-arrow" aria-hidden="true">⇅</span>預留</th><th class="n" title="ERP 倉庫目前庫存；多件組＝可組幾組（庫存÷每組件數）">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n gl">日期</th><th class="n">數量</th></tr></thead><tbody class="pg" data-pid="26368513206" data-sort-stock="0" data-sort-reserve="1"><tr><td class="pname" title="規格 ID 305350386709"><b>GCA2200_會員專享賣場</b><span class="nm" title="【會員專享】【PHILIPS 飛利浦】 充電智能三段式除毛球機 GCA2200/10| 衣物熨燙">充電智能三段式除毛球機 GCA2200/10</span><small>PID 26368513206・原價 699</small></td><td class="n st red" title="已售完">0</td><td class="n zero">0</td><td class="lock"></td><td class="n ">699</td><td class="gl">GCA2200除毛球標</td><td class="code">6814.A2200.146</td><td class="n ">1</td><td class="n ">17</td><td class="n hr" title="6814.A2200.146 可保留量見底：ERP 01 倉可用 0（預留 1）">0</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.G2200.146</b><br>1/5 到 200</td></tr></tbody>
+<tbody class="pg" data-pid="23728485037" data-sort-stock="0" data-sort-reserve="1"><tr><td class="pname" title="規格 ID 109359779643"><b>GCA2200/10</b><span class="nm" title="【PHILIPS 飛利浦】 充電智能三段式除毛球機 GCA2200/10| 衣物熨燙">充電智能三段式除毛球機 GCA2200/10</span><small>PID 23728485037・原價 899</small></td><td class="n st red" title="已售完">0</td><td class="n zero">0</td><td class="lock"></td><td class="n ">899</td><td class="gl">GCA2200除毛球標</td><td class="code">6814.A2200.146</td><td class="n ">1</td><td class="n ">17</td><td class="n hr" title="6814.A2200.146 可保留量見底：ERP 01 倉可用 0（預留 1）">0</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.G2200.146</b><br>1/5 到 200</td></tr></tbody>
+<tbody class="pg" data-pid="17303841107" data-sort-stock="0" data-sort-reserve="4"><tr class="ph"><td colspan="12"><b>GC026/00</b><span class="nm" title="【PHILIPS 飛利浦】 電池式電動除毛球機 GC026| 衣物熨燙">電池式電動除毛球機 GC026</span><small>PID 17303841107・原價 488</small></td></tr><tr><td class="spec" title="規格 ID 152485908437">天空藍</td><td class="n st red" title="已售完">0</td><td class="n blue">3</td><td class="lock"></td><td class="n" rowspan="2">388</td><td class="gl">GC026_00藍除毛機</td><td class="code">6814.G26L1.146</td><td class="n ">4</td><td class="n ">22</td><td class="n hr" title="6814.G26L1.146 可保留量見底：ERP 01 倉可用 0（預留 4）">0</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr class="v1"><td class="spec" title="規格 ID 152485908439">質感黑</td><td class="n st red" title="已售完">0</td><td class="n blue">13</td><td class="lock"></td><td class="gl">GC026_80黑除毛機</td><td class="code">6814.G26K1.146</td><td class="n ">15</td><td class="n ">37</td><td class="n hr" title="6814.G26K1.146 可保留量見底：ERP 01 倉可用 0（預留 15）">0</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody></table>
+        </section>
+<section class="content-panel" data-cat="COF" hidden>
+          <div class="panel-header">
+            <span class="cat-tag cat-COF">COF</span>
+            <span class="panel-count">1 個商品</span> <span class="badge-low">低庫存 1</span>
+          </div>
+          <table class="dt fx stock-table"><colgroup><col style="width:226px"><col style="width:58px"><col style="width:58px"><col style="width:102px"><col style="width:64px"><col style="width:150px"><col style="width:126px"><col style="width:58px"><col style="width:60px"><col style="width:60px"><col style="width:56px"><col style="width:58px"></colgroup><thead><tr class="g"><th colspan="5">蝦皮</th><th colspan="5" class="gl">ERP（一個料號一行）</th><th colspan="2" class="gl">預計到貨</th></tr><tr><th>商品／規格</th><th class="n sortable" data-sort-key="stock" tabindex="0" aria-sort="none" title="蝦皮前台庫存。點擊排序：多→少、少→多、回預設"><span class="sort-arrow" aria-hidden="true">⇅</span>前台</th><th class="n" title="蝦皮待出貨件數（PID+規格ID 對應，按「更新」時一起抓）">待出貨</th><th title="可銷售＝扣掉鎖量後買家能買的數量；限時／平台＝被限時特賣、平台活動鎖住的量">鎖量</th><th class="n" title="蝦皮前台價格">售價</th><th class="gl">料號品名</th><th>料號</th><th class="n sortable" data-sort-key="reserve" tabindex="0" aria-sort="none" title="ERP 蝦皮保留報表的預留數量；多件組＝可賣幾組（預留÷每組件數）。排序時多料號商品取最低的料號。點擊排序：多→少、少→多、回預設"><span class="sort-arrow" aria-hidden="true">⇅</span>預留</th><th class="n" title="ERP 倉庫目前庫存；多件組＝可組幾組（庫存÷每組件數）">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n gl">日期</th><th class="n">數量</th></tr></thead><tbody class="pg" data-pid="19389141432" data-sort-stock="0" data-sort-reserve="0"><tr><td class="pname" title="規格 ID 186770967473"><b>CA6700 4入</b><span class="nm" title="【PHILIPS 飛利浦】 咖啡機除鈣劑 4入組 CA6700| 精品咖啡">咖啡機除鈣劑 4入組 CA6700</span><small>PID 19389141432・原價 1,520</small></td><td class="n st red" title="已售完">0</td><td class="n zero">0</td><td class="lock"></td><td class="n ">1,520</td><td class="gl">CA6700除鈣劑D4 <span class="mult">每組4件</span></td><td class="code">6840.C67D4.146</td><td class="n red" title="6840.C67D4.146：ERP 1，每組 4 件 → 0 組">0</td><td class="n red" title="6840.C67D4.146：ERP 1，每組 4 件 → 0 組">0</td><td class="n hr" title="6840.C67D4.146 可保留量見底：ERP 01 倉可用 0（預留 1）">0</td><td class="gl"></td><td></td></tr></tbody></table>
+        </section></div>
+  </div>
+
+  
+</div>
+
+<script>
+  
+  // === sidebar 切換 ===
+  document.querySelectorAll('.sidebar-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.cat;
+      // active 標記
+      document.querySelectorAll('.sidebar-btn').forEach(b => b.classList.toggle('active', b === btn));
+      // 切 panel
+      document.querySelectorAll('.content-panel').forEach(p => {
+        p.hidden = (p.dataset.cat !== cat);
+      });
+    });
+  });
+
+  // 記住 dashboard auto-reload 時當前選的 tab（存 sessionStorage）
+  const STORAGE_KEY = 'stock-dashboard-active-cat-zero';  // 各 view 頁各記各的
+  const saved = sessionStorage.getItem(STORAGE_KEY);
+  if (saved) {
+    const btn = document.querySelector(`.sidebar-btn[data-cat="${saved}"]`);
+    if (btn) btn.click();
+  }
+  document.querySelectorAll('.sidebar-btn').forEach(btn => {
+    btn.addEventListener('click', () => sessionStorage.setItem(STORAGE_KEY, btn.dataset.cat));
+  });
+
+  
+  // === 表頭排序（蝦皮前台庫存／預留量）：多→少 → 少→多 → 回預設；各分頁獨立 ===
+  const SORT_ARROWS = {descending: '▼', ascending: '▲', none: '⇅'};
+  function setSortState(th, state) {
+    th.setAttribute('aria-sort', state);
+    th.querySelector('.sort-arrow').textContent = SORT_ARROWS[state];
+  }
+  function sortByHeader(th) {
+    const table = th.closest('table');
+    const rows = Array.from(table.tBodies);   // 一個商品＝一個 tbody
+    rows.forEach((tb, i) => { if (tb.dataset.origIdx === undefined) tb.dataset.origIdx = i; });
+    const cur = th.getAttribute('aria-sort');
+    const next = cur === 'none' ? 'descending' : cur === 'descending' ? 'ascending' : 'none';
+    table.querySelectorAll('th.sortable').forEach(h => setSortState(h, 'none'));
+    setSortState(th, next);
+    const key = th.dataset.sortKey === 'stock' ? 'sortStock' : 'sortReserve';
+    const value = tb => Number(tb.dataset[key]);
+    const orig = tb => Number(tb.dataset.origIdx);
+    rows.sort((a, b) => {
+      if (next === 'none') return orig(a) - orig(b);
+      const va = value(a), vb = value(b);
+      // 無法判讀的庫存（-1）不論升降冪都排最後
+      if ((va < 0) !== (vb < 0)) return va < 0 ? 1 : -1;
+      return (next === 'descending' ? vb - va : va - vb) || (orig(a) - orig(b));
+    });
+    rows.forEach(tb => table.appendChild(tb));
+  }
+  document.querySelectorAll('th.sortable').forEach(th => {
+    th.addEventListener('click', () => sortByHeader(th));
+    th.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sortByHeader(th); }
+    });
+  });
+
+  
+  
+</script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+/* 儀表板共用表格版型（2026-12-28 Voice 選的 D 版）。所有頁面的表格都掛 class="dt"。
+   規則：文字靠左、數字靠右、表頭跟著該欄；一個料號一整列；不用 JS 算位置。 */
+table.dt{width:100%;border-collapse:separate;border-spacing:0;background:#30302e;font-size:14px;font-variant-numeric:tabular-nums;margin:0;border:0}
+.dt th{position:sticky;top:0;z-index:2;background:#393936;color:#c9c5bc;font-size:13px;font-weight:600;text-align:left;padding:7px 8px;border:0;border-bottom:1px solid #55554f;white-space:nowrap;text-transform:none;letter-spacing:0;vertical-align:bottom}
+.dt td{padding:6px 8px;border:0;border-top:1px solid #4a4a46;vertical-align:top;overflow-wrap:anywhere;text-align:left;background-clip:padding-box}
+.dt tbody:first-of-type>tr:first-child>td{border-top:0}
+.dt th.n,.dt td.n,.dt th.num,.dt td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;min-width:0}
+.dt td.n,.dt td.num{font-size:14px;font-weight:400}
+.dt tbody tr:hover,.dt tr:hover{background:#3a3a36}
+/* 兩層表頭 */
+.dt tr.g th{z-index:3;height:30px;padding:5px 8px;border-bottom:0}
+.dt tr.g+tr th{top:30px}
+.dt .gl{border-left:1px solid #55554f}
+/* 商品群組：商品之間實線、規格之間虛線、同規格的料號之間不畫線 */
+.dt.fx{table-layout:fixed}
+.dt.fx tbody>tr>td{border-top:0}
+.dt.fx tbody>tr:first-child>td{border-top:1px solid #6a6a63}
+.dt.fx tbody:first-of-type>tr:first-child>td{border-top:0}
+.dt.fx tbody>tr.v1>td{border-top:1px dashed #55554f}
+.dt.fx tbody:hover>tr>td{background:#353532}
+.dt.fx tbody>tr:hover>td{background:#42403b}
+.dt.fx tbody>tr.ph>td{background:#3a3835}
+.dt .ph b,.dt .pname b{font-size:15px;font-weight:700}
+.dt .ph b{margin-right:12px}.dt .ph span.nm{color:#c9c5bc;margin-right:12px}
+.dt .ph small,.dt .pname small{color:#a8a49c;font-size:12px}
+.dt .pname b{display:block;font-size:14px}
+.dt .pname span.nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#c9c5bc;font-size:13px}
+.dt .spec{padding-left:22px}
+.dt .code{font-family:ui-monospace,Consolas,monospace;font-size:13px;color:#c9c5bc}
+.dt .dim{color:#8b877f}.dt .zero{color:#77736b}
+.dt .st{font-weight:700}
+.dt .red{color:#fca5a5;font-weight:700}.dt .yel{color:#fcd34d;font-weight:700}
+.dt .blue{color:#7ab3e0;font-weight:700}
+.dt .lock,.dt .mult{color:#c4a7f0;font-size:13px}.dt .mult{font-size:12px;white-space:nowrap}
+.dt td.hr{color:#fca5a5;font-weight:700;border-right:3px solid #dc5b5b;padding-right:5px}
+.dt td.hy{color:#fcd34d;font-weight:700;border-right:3px solid #c99a1c;padding-right:5px}
+.dt tbody.short td:first-child{box-shadow:inset 4px 0 0 #ea580c}
+/* 預計到貨 */
+.dt td.ar{color:#8fd3a8;font-weight:600}.dt td.ar .late{color:#fcd34d}
+.dt td.rm{color:#fcd34d;font-size:13px}
+.dt td.sm{color:#a8a49c;font-size:12px}.dt td.sm b{font:600 12px ui-monospace,Consolas,monospace;color:#f0efea;white-space:nowrap}
+/* 排序 */
+.dt th.sortable{cursor:pointer;user-select:none}.dt th.sortable:hover{color:#d97757}
+.dt th.sortable:focus-visible{outline:2px solid #d97757;outline-offset:-2px}
+/* 箭頭放在數字欄表頭左邊，右緣才會跟數字切齊 */
+.dt .sort-arrow{margin-left:3px;font-size:10px;opacity:.5}
+.dt th.n .sort-arrow,.dt th.num .sort-arrow{margin:0 3px 0 0}
+.dt th[aria-sort=ascending] .sort-arrow,.dt th[aria-sort=descending] .sort-arrow{opacity:1;color:#d97757}
+@media (max-width:700px){.dt th{position:static}}
+/* 小清單（超賣料號、無紀錄料號）放在主表上方 */
+.dt.alert-list{border-bottom:14px solid #262624}.dt.alert-list th{position:static;background:#4a2424;color:#fca5a5}.dt.alert-list td{background:#352625}
+/* 不分群組的固定欄寬表：每列一條線 */
+.dt.fx tbody.flat>tr>td{border-top:1px solid #4a4a46}.dt.fx tbody.flat:hover>tr>td{background:transparent}.dt.fx tbody.flat>tr:hover>td{background:#3a3a36}
+.table-gap{padding:18px 8px 8px;background:#262624;color:#a8a49c;font-size:13px;font-weight:600}
+.dt small{color:#a8a49c;font-size:12px;font-weight:400}
+.dt td>.chip+small{display:block}
+/* 展開明細裡的小表 */
+.dt tr.hold-detail:hover{background:transparent}.dt .hold-dgrid th{position:static;background:transparent;padding:3px 8px}.dt .hold-dgrid td{padding:3px 8px;border:0;border-bottom:1px solid #3a3550}
+/* 固定欄寬、但一列一筆（特賣各檔） */
+.dt.fx.rows tbody>tr>td,.dt.fx.rows tbody:first-of-type>tr:first-child>td{border-top:1px solid #4a4a46}.dt.fx.rows tbody:hover>tr>td{background:transparent}.dt.fx.rows tbody>tr:hover>td{background:#3a3a36}
