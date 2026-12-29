@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
-<title>總庫存預警 rerender-105525</title>
+<title>總庫存預警 rerender-141315</title>
 <style>
   :root {
     --claude-coral: #d97757; --claude-coral-dark: #b85a3d;
@@ -130,18 +130,19 @@
   footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--claude-border); color: var(--claude-muted); font-size: 13px; text-align: center; }
 </style>
 <link rel="stylesheet" href="dash_table.css">
+
 </head>
 <body>
 <div class="container">
-  <nav class="dash-tabs"><a href="index.html" class="tab">📊 庫存報表</a><a href="low_stock_warning.html" class="tab active">⚠️ 總庫存預警</a></nav><div class="ro-bar" style="margin:14px 0;padding:10px 14px;border-left:4px solid #6fbf73;background:#262624;color:#ecebe6;font-size:14px;line-height:1.6">唯讀版・ERP 資料 2026-12-29 10:54・網頁產生 2026-12-29 10:55</div>
+  <nav class="dash-tabs"><a href="index.html" class="tab">📊 庫存報表</a><a href="low_stock_warning.html" class="tab active">⚠️ 總庫存預警</a></nav><div class="ro-bar" style="margin:14px 0;padding:10px 14px;border-left:4px solid #6fbf73;background:#262624;color:#ecebe6;font-size:14px;line-height:1.6">唯讀版・ERP 資料 2026-12-29 14:11・網頁產生 2026-12-29 14:13</div>
 
   <header>
     <div>
       <h1>⚠️ 總庫存預警</h1>
-      <div class="subtitle">每個規格取最低的料號（含贈品；ERP 倉庫存÷每組件數）&lt; 40 或 ERP 無資料（按品線分組）＋ 🟥 ERP 01 倉可保留量見底 · Run ID: <span class="mono">rerender-105525</span></div>
+      <div class="subtitle">每個規格取最低的料號（含贈品；ERP 倉庫存÷每組件數）&lt; 40 或 ERP 無資料（按品線分組）＋ 🟥 ERP 01 倉可保留量見底 · Run ID: <span class="mono">rerender-141315</span></div>
     </div>
   </header>
-  <div class="eta-bar"><span>🚚 預計到貨：補貨檔存檔 12-28 15:11・讀取 12-29 10:55</span></div>
+  <div class="eta-bar"><span>🚚 預計到貨：補貨檔存檔 12-29 13:57・讀取 12-29 14:13</span></div>
 
   <div class="stats">
     <div class="stat-card warn">
@@ -162,7 +163,7 @@
     </div>
     <div class="stat-card alert" title="ERP 貨品保留作業 01 倉可用數量；=0 見底、1–10 偏低">
       <div class="stat-label">🟥 可保留量見底 / 偏低</div>
-      <div class="stat-value">74 / 35</div>
+      <div class="stat-value">75 / 33</div>
     </div>
   </div>
 
@@ -193,9 +194,9 @@
         </button>
         <div class="hold-block">
           <div class="hold-header">🟥 可保留量見底
-            <span class="hold-total">74 / 35</span>
+            <span class="hold-total">75 / 33</span>
           </div>
-          <div class="hold-sub">ERP 01 倉可用：紅 =0 / 黃 1–10（2026-12-29 10:54）· 借＝01 倉有他人保留、移＝外倉有可用</div>
+          <div class="hold-sub">ERP 01 倉可用：紅 =0 / 黃 1–10（2026-12-29 14:12）· 借＝01 倉有他人保留、移＝外倉有可用</div>
           <button class="sidebar-btn hold-btn" data-cat="hold-AIR">
           <span class="cat-tag cat-AIR">AIR</span>
           <span class="hold-count">6<span class="hold-count-y"> / 6</span></span>
@@ -208,12 +209,12 @@
         </button>
 <button class="sidebar-btn hold-btn" data-cat="hold-KA">
           <span class="cat-tag cat-KA">KA</span>
-          <span class="hold-count">17<span class="hold-count-y"> / 8</span></span>
+          <span class="hold-count">17<span class="hold-count-y"> / 7</span></span>
           <span class="hold-act">借 9・移 0</span>
         </button>
 <button class="sidebar-btn hold-btn" data-cat="hold-GC">
           <span class="cat-tag cat-GC">GC</span>
-          <span class="hold-count">8<span class="hold-count-y"> / 5</span></span>
+          <span class="hold-count">9<span class="hold-count-y"> / 4</span></span>
           <span class="hold-act">借 12・移 1</span>
         </button>
 <button class="sidebar-btn hold-btn" data-cat="hold-FY">
@@ -237,26 +238,26 @@
             <span class="cat-tag cat-AIR">AIR</span>
             <span class="panel-count">19 個預警 · 6 個 ERP=0 · 23 個料號不足</span>
           </div>
-          <table class="dt fx"><colgroup><col style="width:126px"><col style="width:180px"><col style="width:215px"><col style="width:96px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:72px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>不足的料號</th><th>品名</th><th>用在哪些賣場</th><th>狀態</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數">可組數</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody class="flat"><tr><td class="code">6840.F0611.146</td><td>FY0611 HEPA濾網</td><td class="dim">AC0650</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P0611.146</b><br>1/5 到 90</td></tr><tr><td class="code">6840.F1120.146</td><td>FY1120/00濾網-</td><td class="dim">DE5306(雲朵白)</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.D0805.146</td><td>AC0850_81清淨雙</td><td class="dim">AC0850</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">19</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n ">2</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.Y0805.146</td><td>AC0850_81清淨0元</td><td class="dim">AC0850(0元淨級)</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">15</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.F0910.146</td><td>FY0910/30濾網</td><td class="dim">AC0950</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">3</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">3</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.A0921.146</td><td>AC0921_84清淨機</td><td class="dim">AC0921</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">10</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.A0950.146</td><td>AC0950/80清淨機</td><td class="dim">AC0950</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">10</td><td class="n hy">1</td><td class="n zero">1</td><td class="n yel">10</td><td class="gl"></td><td></td></tr><tr><td class="code">7000.EC019.146</td><td>針孔糾察定位器</td><td class="dim">AC3360+AC3681、AC3360雙入</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">10</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P4200.146</td><td>FY4200/30濾網P</td><td class="dim">AC4221</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">13</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">13</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6825.SD802.146</td><td>KSD802多功能烘乾</td><td class="dim">AC3681</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">15</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">15</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.D0293.146</td><td>FY0293/30雙入P</td><td class="dim">AC0850(0元淨級)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">46</td><td class="n ">23</td><td class="n ">3</td><td class="n yel">15</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.Y0950.146</td><td>AC0950_80清淨0元</td><td class="dim">AC0950</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">20</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">20</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.D0910.146</td><td>FY0910/30雙入P</td><td class="dim">AC0950</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">68</td><td class="n hy">7</td><td class="n ">3</td><td class="n yel">22</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.Y0921.146</td><td>AC0921_84清淨0元</td><td class="dim">AC0921(0元淨級)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">22</td><td class="n ">13</td><td class="n zero">1</td><td class="n yel">22</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P3200.146</td><td>FY3200/30濾網P</td><td class="dim">AC3220</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">26</td><td class="n hy">9</td><td class="n zero">1</td><td class="n yel">26</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.A0650.146</td><td>AC0650清淨機</td><td class="dim">AC0650</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">27</td><td class="n hy">2</td><td class="n zero">1</td><td class="n yel">27</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.D0900.146</td><td>FY0900_30雙入P</td><td class="dim">AC0921(0元淨級)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">91</td><td class="n ">67</td><td class="n ">3</td><td class="n yel">30</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P0900.146</b><br>1/5 到 100</td></tr><tr><td class="code">6840.F4200.146</td><td>FY4200/30濾網</td><td class="dim">AC4221</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">30</td><td class="n hy">7</td><td class="n zero">1</td><td class="n yel">30</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6841.A3360.146</td><td>AC3360/80清淨機</td><td class="dim">AC3360雙入</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">60</td><td class="n hy">10</td><td class="n ">2</td><td class="n yel">30</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.A4221.146</td><td>AC4221/81清淨機</td><td class="dim">AC4221</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">31</td><td class="n hy">5</td><td class="n zero">1</td><td class="n yel">31</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6840.F0293.146</td><td>FY0293複合式濾網</td><td class="dim">AC0850</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">35</td><td class="n ">24</td><td class="n zero">1</td><td class="n yel">35</td><td class="gl"></td><td></td></tr><tr><td class="code">6821.W5306.146</td><td>DE5306/86除濕機</td><td class="dim">DE5306(雲朵白)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">37</td><td class="n ">11</td><td class="n zero">1</td><td class="n yel">37</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6821.E5306.146</b><br>1/5 到 400</td></tr><tr><td class="code">6840.P3430.146</td><td>FY3430複合濾網P</td><td class="dim">AC3033(買大送小)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">38</td><td class="n ">24</td><td class="n zero">1</td><td class="n yel">38</td><td class="gl"></td><td></td></tr></tbody></table><div class="table-gap">各賣場規格明細</div>
+          <table class="dt fx"><colgroup><col style="width:126px"><col style="width:180px"><col style="width:215px"><col style="width:96px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:72px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>不足的料號</th><th>品名</th><th>用在哪些賣場</th><th>狀態</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數">可組數</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody class="flat"><tr><td class="code">6840.F0611.146</td><td>FY0611 HEPA濾網</td><td class="dim">AC0650</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P0611.146</b><br>1/5 到 90</td></tr><tr><td class="code">6840.F1120.146</td><td>FY1120/00濾網-</td><td class="dim">DE5306(雲朵白)</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.D0805.146</td><td>AC0850_81清淨雙</td><td class="dim">AC0850</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">19</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n ">2</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.Y0805.146</td><td>AC0850_81清淨0元</td><td class="dim">AC0850(0元淨級)</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">15</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.F0910.146</td><td>FY0910/30濾網</td><td class="dim">AC0950</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">3</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">3</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.A0921.146</td><td>AC0921_84清淨機</td><td class="dim">AC0921</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">10</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.A0950.146</td><td>AC0950/80清淨機</td><td class="dim">AC0950</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">10</td><td class="n hy">1</td><td class="n zero">1</td><td class="n yel">10</td><td class="gl"></td><td></td></tr><tr><td class="code">7000.EC019.146</td><td>針孔糾察定位器</td><td class="dim">AC3360+AC3681、AC3360雙入</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">10</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P4200.146</td><td>FY4200/30濾網P</td><td class="dim">AC4221</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">12</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">12</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6825.SD802.146</td><td>KSD802多功能烘乾</td><td class="dim">AC3681</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">15</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">15</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.D0293.146</td><td>FY0293/30雙入P</td><td class="dim">AC0850(0元淨級)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">46</td><td class="n ">23</td><td class="n ">3</td><td class="n yel">15</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.Y0950.146</td><td>AC0950_80清淨0元</td><td class="dim">AC0950</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">20</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">20</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.D0910.146</td><td>FY0910/30雙入P</td><td class="dim">AC0950</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">68</td><td class="n hy">7</td><td class="n ">3</td><td class="n yel">22</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.Y0921.146</td><td>AC0921_84清淨0元</td><td class="dim">AC0921(0元淨級)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">22</td><td class="n ">13</td><td class="n zero">1</td><td class="n yel">22</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P3200.146</td><td>FY3200/30濾網P</td><td class="dim">AC3220</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">26</td><td class="n hy">9</td><td class="n zero">1</td><td class="n yel">26</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.A0650.146</td><td>AC0650清淨機</td><td class="dim">AC0650</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">27</td><td class="n hy">2</td><td class="n zero">1</td><td class="n yel">27</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.F4200.146</td><td>FY4200/30濾網</td><td class="dim">AC4221</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">29</td><td class="n hy">7</td><td class="n zero">1</td><td class="n yel">29</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6840.D0900.146</td><td>FY0900_30雙入P</td><td class="dim">AC0921(0元淨級)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">91</td><td class="n ">67</td><td class="n ">3</td><td class="n yel">30</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P0900.146</b><br>1/5 到 100</td></tr><tr><td class="code">6841.A3360.146</td><td>AC3360/80清淨機</td><td class="dim">AC3360雙入</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">60</td><td class="n hy">10</td><td class="n ">2</td><td class="n yel">30</td><td class="gl"></td><td></td></tr><tr><td class="code">6841.A4221.146</td><td>AC4221/81清淨機</td><td class="dim">AC4221</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">30</td><td class="n hy">5</td><td class="n zero">1</td><td class="n yel">30</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6840.F0293.146</td><td>FY0293複合式濾網</td><td class="dim">AC0850</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">35</td><td class="n ">24</td><td class="n zero">1</td><td class="n yel">35</td><td class="gl"></td><td></td></tr><tr><td class="code">6821.W5306.146</td><td>DE5306/86除濕機</td><td class="dim">DE5306(雲朵白)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">36</td><td class="n ">11</td><td class="n zero">1</td><td class="n yel">36</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6821.E5306.146</b><br>1/5 到 400</td></tr><tr><td class="code">6840.P3430.146</td><td>FY3430複合濾網P</td><td class="dim">AC3033(買大送小)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">37</td><td class="n ">24</td><td class="n zero">1</td><td class="n yel">37</td><td class="gl"></td><td></td></tr></tbody></table><div class="table-gap">各賣場規格明細</div>
           <table class="dt fx"><colgroup><col style="width:165px"><col style="width:90px"><col style="width:72px"><col style="width:140px"><col style="width:124px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:98px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>商品／規格</th><th>狀態</th><th class="n" title="各料號可組數取最低">可組數</th><th class="gl">料號品名</th><th>料號</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數；「卡住」＝整組被這個料號限制">這料號可組</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody><tr class="status-erp_missing"><td class="pname" rowspan="2"><b>AC0650</b><span class="nm">濾網組</span><small>PID 22666923931</small></td><td rowspan="2"><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red" rowspan="2">0</td><td class="gl">AC0650清淨機</td><td class="code">6841.A0650.146</td><td class="n ">27</td><td class="n hy">2</td><td class="n zero">1</td><td class="n">27</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY0611 HEPA濾網</td><td class="code">6840.F0611.146</td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red"><small>卡住</small> 0</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P0611.146</b><br>1/5 到 90</td></tr></tbody>
 <tbody><tr class="status-erp_missing"><td class="pname" rowspan="2"><b>AC0850</b><span class="nm">單機</span><small>PID 19177375629</small></td><td rowspan="2"><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red" rowspan="2">0</td><td class="gl">AC0850_81清淨雙</td><td class="code">6841.D0805.146</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">19</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red"><small>卡住</small> 0</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY0293複合式濾網</td><td class="code">6840.F0293.146</td><td class="n ">35</td><td class="n ">24</td><td class="n zero">1</td><td class="n">35</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-erp_missing"><td class="pname"><b>AC0850</b><span class="nm">雙入組</span><small>PID 19177375629</small></td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red">0</td><td class="gl">AC0850_81清淨雙</td><td class="code">6841.D0805.146</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">19</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n ">2</td><td class="n">0</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-erp_missing"><td class="pname" rowspan="2"><b>AC0850(0元淨級)</b><span class="nm">FY0293*6+AC0850</span><small>PID 22673465798</small></td><td rowspan="2"><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red" rowspan="2">0</td><td class="gl">AC0850_81清淨0元</td><td class="code">6841.Y0805.146</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">15</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red"><small>卡住</small> 0</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY0293/30雙入P</td><td class="code">6840.D0293.146</td><td class="n ">46</td><td class="n ">23</td><td class="n ">3</td><td class="n">15</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-erp_missing"><td class="pname" rowspan="2"><b>DE5306(雲朵白)</b><span class="nm">雲朵白 DE5306/80</span><small>PID 29631176897</small></td><td rowspan="2"><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red" rowspan="2">0</td><td class="gl">DE5306/80除濕機</td><td class="code">6821.D5306.146</td><td class="n ">112</td><td class="n ">48</td><td class="n zero">1</td><td class="n">112</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6821.E5306.146</b><br>1/5 到 400</td></tr><tr><td class="gl">FY1120/00濾網-</td><td class="code">6840.F1120.146</td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red"><small>卡住</small> 0</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-erp_missing"><td class="pname" rowspan="2"><b>DE5306(雲朵白)</b><span class="nm">柔霧奶茶 DE5306/86</span><small>PID 29631176897</small></td><td rowspan="2"><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red" rowspan="2">0</td><td class="gl">DE5306/86除濕機</td><td class="code">6821.W5306.146</td><td class="n ">37</td><td class="n ">11</td><td class="n zero">1</td><td class="n">37</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6821.E5306.146</b><br>1/5 到 400</td></tr><tr><td class="gl">FY1120/00濾網-</td><td class="code">6840.F1120.146</td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red"><small>卡住</small> 0</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-erp_missing"><td class="pname" rowspan="2"><b>DE5306(雲朵白)</b><span class="nm">雲朵白 DE5306/80</span><small>PID 29631176897</small></td><td rowspan="2"><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red" rowspan="2">0</td><td class="gl">DE5306/80除濕機</td><td class="code">6821.D5306.146</td><td class="n ">108</td><td class="n ">46</td><td class="n zero">1</td><td class="n">108</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6821.E5306.146</b><br>1/5 到 400</td></tr><tr><td class="gl">FY1120/00濾網-</td><td class="code">6840.F1120.146</td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red"><small>卡住</small> 0</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-erp_missing"><td class="pname" rowspan="2"><b>DE5306(雲朵白)</b><span class="nm">柔霧奶茶 DE5306/86</span><small>PID 29631176897</small></td><td rowspan="2"><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red" rowspan="2">0</td><td class="gl">DE5306/86除濕機</td><td class="code">6821.W5306.146</td><td class="n ">36</td><td class="n ">11</td><td class="n zero">1</td><td class="n">36</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6821.E5306.146</b><br>1/5 到 400</td></tr><tr><td class="gl">FY1120/00濾網-</td><td class="code">6840.F1120.146</td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red"><small>卡住</small> 0</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC0950</b><span class="nm">單機+贈1濾網</span><small>PID 29632558093</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">3</td><td class="gl">AC0950/80清淨機</td><td class="code">6841.A0950.146</td><td class="n ">10</td><td class="n hy">1</td><td class="n zero">1</td><td class="n">10</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY0910/30濾網</td><td class="code">6840.F0910.146</td><td class="n ">3</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 3</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC0921</b><small>PID 45112441895</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">10</td><td class="gl">AC0921_84清淨機</td><td class="code">6841.A0921.146</td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 10</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY0900複合濾網F</td><td class="code">6840.F0900.146</td><td class="n ">48</td><td class="n ">20</td><td class="n zero">1</td><td class="n">48</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P0900.146</b><br>1/5 到 100</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="5"><b>AC3360+AC3681</b><small>PID 42512242593</small></td><td rowspan="5"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="5">10</td><td class="gl">AC3360/80清淨機</td><td class="code">6841.A3360.146</td><td class="n ">60</td><td class="n hy">10</td><td class="n zero">1</td><td class="n">60</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3110/00濾網F</td><td class="code">6840.F3110.146</td><td class="n ">92</td><td class="n ">54</td><td class="n zero">1</td><td class="n">92</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P3110.146</b><br>1/5 到 30</td></tr><tr><td class="gl">AC3681/81清淨機</td><td class="code">6841.3681W.146</td><td class="n ">108</td><td class="n ">12</td><td class="n zero">1</td><td class="n">108</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3129複合式濾網</td><td class="code">6840.F3129.146</td><td class="n ">147</td><td class="n ">73</td><td class="n zero">1</td><td class="n">147</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P3129.146</b><br>1/5 到 100</td></tr><tr><td class="gl">針孔糾察定位器</td><td class="code">7000.EC019.146</td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 10</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>AC3360雙入</b><small>PID 42467393856</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">10</td><td class="gl">AC3360/80清淨機</td><td class="code">6841.A3360.146</td><td class="n ">60</td><td class="n hy">10</td><td class="n ">2</td><td class="n">30</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3110/00濾網F</td><td class="code">6840.F3110.146</td><td class="n ">92</td><td class="n ">54</td><td class="n ">2</td><td class="n">46</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P3110.146</b><br>1/5 到 30</td></tr><tr><td class="gl">針孔糾察定位器</td><td class="code">7000.EC019.146</td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 10</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>AC4221</b><span class="nm">隨貨附贈2年濾網(不參與登錄贈除濕機）</span><small>PID 28963968088</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">13</td><td class="gl">AC4221/81清淨機</td><td class="code">6841.A4221.146</td><td class="n ">31</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">31</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="gl">FY4200/30濾網P</td><td class="code">6840.P4200.146</td><td class="n ">13</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 13</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="gl">FY4200/30濾網</td><td class="code">6840.F4200.146</td><td class="n ">30</td><td class="n hy">7</td><td class="n zero">1</td><td class="n">30</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC4221</b><span class="nm">隨貨附贈1年濾網 + 登錄贈除濕機</span><small>PID 28963968088</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">13</td><td class="gl">AC4221/81清淨機</td><td class="code">6841.A4221.146</td><td class="n ">31</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">31</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="gl">FY4200/30濾網P</td><td class="code">6840.P4200.146</td><td class="n ">13</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 13</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>AC4221</b><span class="nm">隨貨附贈2年濾網(不參與登錄贈除濕機）</span><small>PID 28963968088</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">12</td><td class="gl">AC4221/81清淨機</td><td class="code">6841.A4221.146</td><td class="n ">30</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">30</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="gl">FY4200/30濾網P</td><td class="code">6840.P4200.146</td><td class="n ">12</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 12</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="gl">FY4200/30濾網</td><td class="code">6840.F4200.146</td><td class="n ">29</td><td class="n hy">7</td><td class="n zero">1</td><td class="n">29</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC4221</b><span class="nm">隨貨附贈1年濾網 + 登錄贈除濕機</span><small>PID 28963968088</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">12</td><td class="gl">AC4221/81清淨機</td><td class="code">6841.A4221.146</td><td class="n ">30</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">30</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="gl">FY4200/30濾網P</td><td class="code">6840.P4200.146</td><td class="n ">12</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 12</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>AC3681</b><span class="nm">單機+贈濾網*1(不參與登錄贈)</span><small>PID 24271530756</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">15</td><td class="gl">AC3681/81清淨機</td><td class="code">6841.3681W.146</td><td class="n ">108</td><td class="n ">12</td><td class="n zero">1</td><td class="n">108</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3129複合式濾網</td><td class="code">6840.F3129.146</td><td class="n ">147</td><td class="n ">73</td><td class="n zero">1</td><td class="n">147</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P3129.146</b><br>1/5 到 100</td></tr><tr><td class="gl">KSD802多功能烘乾</td><td class="code">6825.SD802.146</td><td class="n ">15</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 15</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC0950</b><span class="nm">單機+贈6濾網</span><small>PID 29632558093</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">20</td><td class="gl">AC0950_80清淨0元</td><td class="code">6841.Y0950.146</td><td class="n ">20</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 20</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY0910/30雙入P</td><td class="code">6840.D0910.146</td><td class="n ">68</td><td class="n hy">7</td><td class="n ">3</td><td class="n">22</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC0921(0元淨級)</b><small>PID 43080050281</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">22</td><td class="gl">AC0921_84清淨0元</td><td class="code">6841.Y0921.146</td><td class="n ">22</td><td class="n ">13</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 22</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY0900_30雙入P</td><td class="code">6840.D0900.146</td><td class="n ">91</td><td class="n ">67</td><td class="n ">3</td><td class="n">30</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6840.P0900.146</b><br>1/5 到 100</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC3220</b><span class="nm">隨貨附贈1年濾網 + 登錄贈除濕機</span><small>PID 28314263780</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">26</td><td class="gl">AC3220/80清淨機</td><td class="code">6841.A3220.146</td><td class="n ">41</td><td class="n ">16</td><td class="n zero">1</td><td class="n">41</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3200/30濾網P</td><td class="code">6840.P3200.146</td><td class="n ">26</td><td class="n hy">9</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 26</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>AC0650</b><span class="nm">單機</span><small>PID 22666923931</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">27</td><td class="gl">AC0650清淨機</td><td class="code">6841.A0650.146</td><td class="n ">27</td><td class="n hy">2</td><td class="n zero">1</td><td class="n">27</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC4221</b><span class="nm">隨貨附贈1年濾網(不參與登錄贈除濕機）</span><small>PID 28963968088</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">30</td><td class="gl">AC4221/81清淨機</td><td class="code">6841.A4221.146</td><td class="n ">31</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">31</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="gl">FY4200/30濾網</td><td class="code">6840.F4200.146</td><td class="n ">30</td><td class="n hy">7</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 30</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>AC3033(買大送小)</b><span class="nm">單機+贈2組濾網(登錄贈AC0921)</span><small>PID 17903172357</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">38</td><td class="gl">AC3033清淨機新</td><td class="code">6841.N3033.146</td><td class="n ">97</td><td class="n ">36</td><td class="n zero">1</td><td class="n">97</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3430複合式濾網</td><td class="code">6840.F3430.146</td><td class="n ">228</td><td class="n ">161</td><td class="n zero">1</td><td class="n">228</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3430複合濾網P</td><td class="code">6840.P3430.146</td><td class="n ">38</td><td class="n ">24</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 38</td><td class="gl"></td><td></td></tr></tbody></table>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>AC4221</b><span class="nm">隨貨附贈1年濾網(不參與登錄贈除濕機）</span><small>PID 28963968088</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">29</td><td class="gl">AC4221/81清淨機</td><td class="code">6841.A4221.146</td><td class="n ">30</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">30</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="gl">FY4200/30濾網</td><td class="code">6840.F4200.146</td><td class="n ">29</td><td class="n hy">7</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 29</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>AC3033(買大送小)</b><span class="nm">單機+贈2組濾網(登錄贈AC0921)</span><small>PID 17903172357</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">37</td><td class="gl">AC3033清淨機新</td><td class="code">6841.N3033.146</td><td class="n ">97</td><td class="n ">36</td><td class="n zero">1</td><td class="n">97</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3430複合式濾網</td><td class="code">6840.F3430.146</td><td class="n ">228</td><td class="n ">161</td><td class="n zero">1</td><td class="n">228</td><td class="gl"></td><td></td></tr><tr><td class="gl">FY3430複合濾網P</td><td class="code">6840.P3430.146</td><td class="n ">37</td><td class="n ">24</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 37</td><td class="gl"></td><td></td></tr></tbody></table>
         </section>
 <section class="content-panel" data-cat="COF" hidden>
           <div class="panel-header">
@@ -270,7 +271,7 @@
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>EP5547 + 湛盧咖啡豆18包($9,720)</b><span class="nm">香檳金</span><small>PID 44050985452</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">6</td><td class="gl">EP5544咖啡機金</td><td class="code">6839.E5544.146</td><td class="n ">6</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 6</td><td class="gl"></td><td></td></tr><tr><td class="gl">湛盧咖啡豆券6包</td><td class="code">7000.ZLU60.003</td><td class="n ">132</td><td class="n ">70</td><td class="n ">3</td><td class="n">44</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>EP5548 + 清淨機AC0819</b><small>PID 41969357817</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">6</td><td class="gl">EP5548/62咖啡機</td><td class="code">6839.E5548.146</td><td class="n ">6</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 6</td><td class="gl"></td><td></td></tr><tr><td class="gl">AC0819清淨機</td><td class="code">6841.A0819.146</td><td class="n ">144</td><td class="n ">97</td><td class="n zero">1</td><td class="n">144</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>EP5548 + 湛盧咖啡豆18包($9,720)</b><small>PID 43969370606</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">6</td><td class="gl">EP5548/62咖啡機</td><td class="code">6839.E5548.146</td><td class="n ">6</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 6</td><td class="gl"></td><td></td></tr><tr><td class="gl">湛盧咖啡豆券6包</td><td class="code">7000.ZLU60.003</td><td class="n ">132</td><td class="n ">70</td><td class="n ">3</td><td class="n">44</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>EP5548 + 黑皮小星NA110/00</b><small>PID 42365150663</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">6</td><td class="gl">EP5548/62咖啡機</td><td class="code">6839.E5548.146</td><td class="n ">6</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 6</td><td class="gl"></td><td></td></tr><tr><td class="gl">NA110/00氣炸鍋黑</td><td class="code">6831.H1100.146</td><td class="n ">68</td><td class="n ">16</td><td class="n zero">1</td><td class="n">68</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>EP5548 + 黑皮小星NA110/00</b><small>PID 42365150663</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">6</td><td class="gl">EP5548/62咖啡機</td><td class="code">6839.E5548.146</td><td class="n ">6</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 6</td><td class="gl"></td><td></td></tr><tr><td class="gl">NA110/00氣炸鍋黑</td><td class="code">6831.H1100.146</td><td class="n ">66</td><td class="n ">16</td><td class="n zero">1</td><td class="n">66</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>BAR311</b><small>PID 56716399083</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">9</td><td class="gl">BAR311_00奶泡機</td><td class="code">6830.BA311.146</td><td class="n ">9</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">9</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>EP2224＋BAR311/61</b><small>PID 42156658695</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">9</td><td class="gl">EP2224/10咖啡機</td><td class="code">6839.E2224.146</td><td class="n ">19</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">19</td><td class="gl"></td><td></td></tr><tr><td class="gl">BAR311_00奶泡機</td><td class="code">6830.BA311.146</td><td class="n ">9</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 9</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>EP3326 + BAR311</b><small>PID 43605758854</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">9</td><td class="gl">EP3326/94咖啡機</td><td class="code">6839.E3326.146</td><td class="n ">18</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">18</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="gl">BAR311_00奶泡機</td><td class="code">6830.BA311.146</td><td class="n ">9</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 9</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
@@ -293,65 +294,65 @@
             <span class="cat-tag cat-KA">KA</span>
             <span class="panel-count">21 個預警 · 1 個 ERP=0 · 17 個料號不足</span>
           </div>
-          <table class="dt fx"><colgroup><col style="width:126px"><col style="width:180px"><col style="width:215px"><col style="width:96px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:72px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>不足的料號</th><th>品名</th><th>用在哪些賣場</th><th>狀態</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數">可組數</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody class="flat"><tr><td class="code">6831.D3073.146</td><td>HD3073/51電子鍋</td><td class="dim">HD3073/50</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6838.H2738.146</td><td>HR2738/00榨汁機</td><td class="dim">HR2738/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">1</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">1</td><td class="gl"></td><td></td></tr><tr><td class="code">6835.H5850.146</td><td>HD5850_90電磁爐</td><td class="dim">HD5850/90、NA547/07</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">10</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6831.H3170.146</td><td>HD3170/50電子鍋</td><td class="dim">HD3170/50</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">14</td><td class="n hy">3</td><td class="n zero">1</td><td class="n yel">14</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H7000.146</td><td>HD7000_90電子鍋</td><td class="dim">HD7000</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">14</td><td class="n hy">3</td><td class="n zero">1</td><td class="n yel">14</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H5225.146</td><td>HD5225_60電子鍋</td><td class="dim">粒粒安 無塗層IH智慧電子鍋(HD5225/60)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">19</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">19</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H3073.146</td><td>HD3073/50電子鍋</td><td class="dim">HD3073/50、NA221+HD3073(白)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">22</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">22</td><td class="gl"></td><td></td></tr><tr><td class="code">6835.H4990.146</td><td>HD4990黑晶爐金</td><td class="dim">HD4990/50、HD4990_會員專享賣場</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">22</td><td class="n hy">5</td><td class="n zero">1</td><td class="n yel">22</td><td class="gl"></td><td></td></tr><tr><td class="code">6838.H7510.146</td><td>HR7510調理機白</td><td class="dim">HR7510/02</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">22</td><td class="n ">12</td><td class="n zero">1</td><td class="n yel">22</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H3411.146</td><td>NA341/10氣炸鍋</td><td class="dim">NA341/10</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">24</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">24</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H2616.146</td><td>HD2616_70萬用鍋</td><td class="dim">全新上市!! 飛利浦雙重脈衝智慧萬用鍋HD2616</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">26</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">26</td><td class="gl"></td><td></td></tr><tr><td class="code">6836.H2582.146</td><td>HD2582/92烤麵包</td><td class="dim">HD2582、HD2582/92</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">28</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">28</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H2210.146</td><td>NA221/00氣炸鍋黑</td><td class="dim">NA221/10</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">29</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">29</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6838.H7320.146</td><td>HR7320調理機黑</td><td class="dim">HR7320/12</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">30</td><td class="n hy">1</td><td class="n zero">1</td><td class="n yel">30</td><td class="gl"></td><td></td></tr><tr><td class="code">7000.EC023.146</td><td>HD2633食譜書</td><td class="dim">HD2633</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">37</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">37</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H2633.146</td><td>HD2633_80萬用鍋</td><td class="dim">HD2633</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">39</td><td class="n hy">10</td><td class="n zero">1</td><td class="n yel">39</td><td class="gl"></td><td></td></tr><tr><td class="code">7000.EC011.146</td><td>日正非基改黃豆</td><td class="dim">HR2038/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">79</td><td class="n hy">1</td><td class="n ">2</td><td class="n yel">39</td><td class="gl"></td><td></td></tr></tbody></table><div class="table-gap">各賣場規格明細</div>
+          <table class="dt fx"><colgroup><col style="width:126px"><col style="width:180px"><col style="width:215px"><col style="width:96px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:72px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>不足的料號</th><th>品名</th><th>用在哪些賣場</th><th>狀態</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數">可組數</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody class="flat"><tr><td class="code">6831.D3073.146</td><td>HD3073/51電子鍋</td><td class="dim">HD3073/50</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6838.H2738.146</td><td>HR2738/00榨汁機</td><td class="dim">HR2738/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">1</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">1</td><td class="gl"></td><td></td></tr><tr><td class="code">6835.H5850.146</td><td>HD5850_90電磁爐</td><td class="dim">HD5850/90、NA547/07</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">10</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6831.H3170.146</td><td>HD3170/50電子鍋</td><td class="dim">HD3170/50</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">14</td><td class="n hy">3</td><td class="n zero">1</td><td class="n yel">14</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H7000.146</td><td>HD7000_90電子鍋</td><td class="dim">HD7000</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">14</td><td class="n hy">3</td><td class="n zero">1</td><td class="n yel">14</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H5225.146</td><td>HD5225_60電子鍋</td><td class="dim">粒粒安 無塗層IH智慧電子鍋(HD5225/60)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">19</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">19</td><td class="gl"></td><td></td></tr><tr><td class="code">6838.H7510.146</td><td>HR7510調理機白</td><td class="dim">HR7510/02</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">20</td><td class="n ">12</td><td class="n zero">1</td><td class="n yel">20</td><td class="gl"></td><td></td></tr><tr><td class="code">6835.H4990.146</td><td>HD4990黑晶爐金</td><td class="dim">HD4990/50、HD4990_會員專享賣場</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">21</td><td class="n hy">5</td><td class="n zero">1</td><td class="n yel">21</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H3073.146</td><td>HD3073/50電子鍋</td><td class="dim">HD3073/50、NA221+HD3073(白)</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">22</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">22</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H3411.146</td><td>NA341/10氣炸鍋</td><td class="dim">NA341/10</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">24</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">24</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H2616.146</td><td>HD2616_70萬用鍋</td><td class="dim">全新上市!! 飛利浦雙重脈衝智慧萬用鍋HD2616</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">25</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">25</td><td class="gl"></td><td></td></tr><tr><td class="code">6836.H2582.146</td><td>HD2582/92烤麵包</td><td class="dim">HD2582、HD2582/92</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">28</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">28</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H2210.146</td><td>NA221/00氣炸鍋黑</td><td class="dim">NA221/10</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">29</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">29</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6838.H7320.146</td><td>HR7320調理機黑</td><td class="dim">HR7320/12</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">30</td><td class="n hy">1</td><td class="n zero">1</td><td class="n yel">30</td><td class="gl"></td><td></td></tr><tr><td class="code">7000.EC023.146</td><td>HD2633食譜書</td><td class="dim">HD2633</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">35</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">35</td><td class="gl"></td><td></td></tr><tr><td class="code">6831.H2633.146</td><td>HD2633_80萬用鍋</td><td class="dim">HD2633</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">37</td><td class="n hy">10</td><td class="n zero">1</td><td class="n yel">37</td><td class="gl"></td><td></td></tr><tr><td class="code">7000.EC011.146</td><td>日正非基改黃豆</td><td class="dim">HR2038/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">77</td><td class="n hy">1</td><td class="n ">2</td><td class="n yel">38</td><td class="gl"></td><td></td></tr></tbody></table><div class="table-gap">各賣場規格明細</div>
           <table class="dt fx"><colgroup><col style="width:165px"><col style="width:90px"><col style="width:72px"><col style="width:140px"><col style="width:124px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:98px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>商品／規格</th><th>狀態</th><th class="n" title="各料號可組數取最低">可組數</th><th class="gl">料號品名</th><th>料號</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數；「卡住」＝整組被這個料號限制">這料號可組</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody><tr class="status-erp_missing"><td class="pname"><b>HD3073/50</b><span class="nm">芝麻黑HD3073/51</span><small>PID 24841140059</small></td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red">0</td><td class="gl">HD3073/51電子鍋</td><td class="code">6831.D3073.146</td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n">0</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>HR2738/00</b><small>PID 57256229069</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">1</td><td class="gl">HR2738/00榨汁機</td><td class="code">6838.H2738.146</td><td class="n ">1</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">1</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>HD5850/90</b><span class="nm">單機</span><small>PID 57859561559</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">10</td><td class="gl">HD5850_90電磁爐</td><td class="code">6835.H5850.146</td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">10</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>HD5850/90</b><span class="nm">夏日超值組+贈果汁機</span><small>PID 57859561559</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">10</td><td class="gl">HD5850_90電磁爐</td><td class="code">6835.H5850.146</td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 10</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="gl">HR2510/01調理機</td><td class="code">6838.H2510.146</td><td class="n ">69</td><td class="n ">15</td><td class="n zero">1</td><td class="n">69</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>NA547/07</b><span class="nm">單機+贈 HD5850 電磁爐</span><small>PID 58155883818</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">10</td><td class="gl">NA547_07氣炸鍋黑</td><td class="code">6831.H5477.146</td><td class="n ">75</td><td class="n hy">1</td><td class="n zero">1</td><td class="n">75</td><td class="gl"></td><td></td></tr><tr><td class="gl">HD5850_90電磁爐</td><td class="code">6835.H5850.146</td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 10</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="gl">生活選品禮盒</td><td class="code">7000.EC018.146</td><td class="n ">53</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">53</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>HD5850/90</b><span class="nm">夏日超值組+贈果汁機</span><small>PID 57859561559</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">10</td><td class="gl">HD5850_90電磁爐</td><td class="code">6835.H5850.146</td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 10</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="gl">HR2510/01調理機</td><td class="code">6838.H2510.146</td><td class="n ">68</td><td class="n ">15</td><td class="n zero">1</td><td class="n">68</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>NA547/07</b><span class="nm">單機+贈 HD5850 電磁爐</span><small>PID 58155883818</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">10</td><td class="gl">NA547_07氣炸鍋黑</td><td class="code">6831.H5477.146</td><td class="n ">74</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">74</td><td class="gl"></td><td></td></tr><tr><td class="gl">HD5850_90電磁爐</td><td class="code">6835.H5850.146</td><td class="n ">10</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 10</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="gl">生活選品禮盒</td><td class="code">7000.EC018.146</td><td class="n ">53</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">53</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>HD3170/50</b><small>PID 28825347345</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">14</td><td class="gl">HD3170/50電子鍋</td><td class="code">6831.H3170.146</td><td class="n ">14</td><td class="n hy">3</td><td class="n zero">1</td><td class="n">14</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>HD7000</b><small>PID 56820121402</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">14</td><td class="gl">HD7000_90電子鍋</td><td class="code">6831.H7000.146</td><td class="n ">14</td><td class="n hy">3</td><td class="n zero">1</td><td class="n">14</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>粒粒安 無塗層IH智慧電子鍋(HD5225/60)</b><small>PID 50565108698</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">19</td><td class="gl">HD5225_60電子鍋</td><td class="code">6831.H5225.146</td><td class="n ">19</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">19</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname"><b>HR7510/02</b><small>PID 26675921569</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">20</td><td class="gl">HR7510調理機白</td><td class="code">6838.H7510.146</td><td class="n ">20</td><td class="n ">12</td><td class="n zero">1</td><td class="n">20</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname"><b>HD4990/50</b><small>PID 28825488189</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">21</td><td class="gl">HD4990黑晶爐金</td><td class="code">6835.H4990.146</td><td class="n ">21</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">21</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname"><b>HD4990_會員專享賣場</b><small>PID 45302922929</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">21</td><td class="gl">HD4990黑晶爐金</td><td class="code">6835.H4990.146</td><td class="n ">21</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">21</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>HD3073/50</b><span class="nm">雲朵白HD3073/50</span><small>PID 24841140059</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">22</td><td class="gl">HD3073/50電子鍋</td><td class="code">6831.H3073.146</td><td class="n ">22</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">22</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>HD4990/50</b><small>PID 28825488189</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">22</td><td class="gl">HD4990黑晶爐金</td><td class="code">6835.H4990.146</td><td class="n ">22</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">22</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>HD4990_會員專享賣場</b><small>PID 45302922929</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">22</td><td class="gl">HD4990黑晶爐金</td><td class="code">6835.H4990.146</td><td class="n ">22</td><td class="n hy">5</td><td class="n zero">1</td><td class="n">22</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>HR7510/02</b><small>PID 26675921569</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">22</td><td class="gl">HR7510調理機白</td><td class="code">6838.H7510.146</td><td class="n ">22</td><td class="n ">12</td><td class="n zero">1</td><td class="n">22</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>NA221+HD3073(白)</b><small>PID 40205754184</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">22</td><td class="gl">NA221/10氣炸鍋白</td><td class="code">6831.H2211.146</td><td class="n ">132</td><td class="n ">45</td><td class="n zero">1</td><td class="n">132</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6831.H2210.146</b><br>1/5 到 100</td></tr><tr><td class="gl">HD3073/50電子鍋</td><td class="code">6831.H3073.146</td><td class="n ">22</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 22</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="3"><b>NA341/10</b><span class="nm">單機</span><small>PID 29885626771</small></td><td rowspan="3"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="3">24</td><td class="gl">NA341/10氣炸鍋</td><td class="code">6831.H3411.146</td><td class="n ">24</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 24</td><td class="gl"></td><td></td></tr><tr><td class="gl">氣炸鍋兩用蛋糕模</td><td class="code">6830.CL339.146</td><td class="n ">237</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">237</td><td class="gl"></td><td></td></tr><tr><td class="gl">氣炸鍋兩用蛋糕模</td><td class="code">6830.CL339.146</td><td class="n ">237</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">237</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>全新上市!! 飛利浦雙重脈衝智慧萬用鍋HD2616</b><small>PID 53168312303</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">26</td><td class="gl">HD2616_70萬用鍋</td><td class="code">6831.H2616.146</td><td class="n ">26</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">26</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname"><b>全新上市!! 飛利浦雙重脈衝智慧萬用鍋HD2616</b><small>PID 53168312303</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">25</td><td class="gl">HD2616_70萬用鍋</td><td class="code">6831.H2616.146</td><td class="n ">25</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">25</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>HD2582</b><small>PID 29882332381</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">28</td><td class="gl">HD2582/92烤麵包</td><td class="code">6836.H2582.146</td><td class="n ">28</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">28</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>HD2582/92</b><span class="nm">黑色</span><small>PID 29487483100</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">28</td><td class="gl">HD2582/92烤麵包</td><td class="code">6836.H2582.146</td><td class="n ">28</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">28</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>NA221/10</b><span class="nm">黑</span><small>PID 26872760916</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">29</td><td class="gl">NA221/00氣炸鍋黑</td><td class="code">6831.H2210.146</td><td class="n ">29</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">29</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>HR7320/12</b><small>PID 24891326690</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">30</td><td class="gl">HR7320調理機黑</td><td class="code">6838.H7320.146</td><td class="n ">30</td><td class="n hy">1</td><td class="n zero">1</td><td class="n">30</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>HD2633</b><small>PID 55018302329</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">37</td><td class="gl">HD2633_80萬用鍋</td><td class="code">6831.H2633.146</td><td class="n ">39</td><td class="n hy">10</td><td class="n zero">1</td><td class="n">39</td><td class="gl"></td><td></td></tr><tr><td class="gl">HD2633食譜書</td><td class="code">7000.EC023.146</td><td class="n ">37</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 37</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>HR2038/30</b><small>PID 29422760146</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">39</td><td class="gl">HR2038/30 豆漿機</td><td class="code">6838.H2038.146</td><td class="n ">122</td><td class="n ">21</td><td class="n zero">1</td><td class="n">122</td><td class="gl"></td><td></td></tr><tr><td class="gl">日正非基改黃豆</td><td class="code">7000.EC011.146</td><td class="n ">79</td><td class="n hy">1</td><td class="n ">2</td><td class="n yel"><small>卡住</small> 39</td><td class="gl"></td><td></td></tr></tbody></table>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>HD2633</b><small>PID 55018302329</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">35</td><td class="gl">HD2633_80萬用鍋</td><td class="code">6831.H2633.146</td><td class="n ">37</td><td class="n hy">10</td><td class="n zero">1</td><td class="n">37</td><td class="gl"></td><td></td></tr><tr><td class="gl">HD2633食譜書</td><td class="code">7000.EC023.146</td><td class="n ">35</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 35</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>HR2038/30</b><small>PID 29422760146</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">38</td><td class="gl">HR2038/30 豆漿機</td><td class="code">6838.H2038.146</td><td class="n ">121</td><td class="n ">21</td><td class="n zero">1</td><td class="n">121</td><td class="gl"></td><td></td></tr><tr><td class="gl">日正非基改黃豆</td><td class="code">7000.EC011.146</td><td class="n ">77</td><td class="n hy">1</td><td class="n ">2</td><td class="n yel"><small>卡住</small> 38</td><td class="gl"></td><td></td></tr></tbody></table>
         </section>
 <section class="content-panel" data-cat="GC" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-GC">GC</span>
             <span class="panel-count">9 個預警 · 3 個 ERP=0 · 8 個料號不足</span>
           </div>
-          <table class="dt fx"><colgroup><col style="width:126px"><col style="width:180px"><col style="width:215px"><col style="width:96px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:72px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>不足的料號</th><th>品名</th><th>用在哪些賣場</th><th>狀態</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數">可組數</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody class="flat"><tr><td class="code">6814.G2010.146</td><td>DST2010/90熨斗</td><td class="dim">DST2010/20</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.D2010.146</b><br>暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6814.G3014.146</td><td>STH3014/30掛燙紫</td><td class="dim">STH3020/13</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">2</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n ">2</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6814.G26L1.146</td><td>GC026_00藍除毛機</td><td class="dim">GC026/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">12</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">12</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6814.A2200.146</td><td>GCA2200除毛球標</td><td class="dim">GCA2200/10、GCA2200_會員專享賣場</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">17</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">17</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.G2200.146</b><br>1/5 到 200</td></tr><tr><td class="code">6814.G26K1.146</td><td>GC026_80黑除毛機</td><td class="dim">GC026/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">17</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">17</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6814.G1010.146</td><td>STE1010/70掛燙機</td><td class="dim">STE1010/70</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">18</td><td class="n hy">9</td><td class="n zero">1</td><td class="n yel">18</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6814.A5030.146</td><td>STH5030掛燙機標</td><td class="dim">STH5030/80</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">32</td><td class="n hy">2</td><td class="n zero">1</td><td class="n yel">32</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.S5030.146</b><br>1/5 到 650</td></tr><tr><td class="code">6800.DA317.146</td><td>飛利浦質感衣架綠</td><td class="dim">STE1010/70</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">36</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">36</td><td class="gl"></td><td></td></tr></tbody></table><div class="table-gap">各賣場規格明細</div>
+          <table class="dt fx"><colgroup><col style="width:126px"><col style="width:180px"><col style="width:215px"><col style="width:96px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:72px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>不足的料號</th><th>品名</th><th>用在哪些賣場</th><th>狀態</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數">可組數</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody class="flat"><tr><td class="code">6814.G2010.146</td><td>DST2010/90熨斗</td><td class="dim">DST2010/20</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n red">0</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.D2010.146</b><br>暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6814.G3014.146</td><td>STH3014/30掛燙紫</td><td class="dim">STH3020/13</td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">2</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n ">2</td><td class="n red">0</td><td class="gl"></td><td></td></tr><tr><td class="code">6814.G26L1.146</td><td>GC026_00藍除毛機</td><td class="dim">GC026/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">12</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">12</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6814.G26K1.146</td><td>GC026_80黑除毛機</td><td class="dim">GC026/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">14</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">14</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6814.A2200.146</td><td>GCA2200除毛球標</td><td class="dim">GCA2200/10、GCA2200_會員專享賣場</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">17</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">17</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.G2200.146</b><br>1/5 到 200</td></tr><tr><td class="code">6814.G1010.146</td><td>STE1010/70掛燙機</td><td class="dim">STE1010/70</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">18</td><td class="n hy">9</td><td class="n zero">1</td><td class="n yel">18</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6814.A5030.146</td><td>STH5030掛燙機標</td><td class="dim">STH5030/80</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">30</td><td class="n hy">2</td><td class="n zero">1</td><td class="n yel">30</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.S5030.146</b><br>1/5 到 650</td></tr><tr><td class="code">6800.DA317.146</td><td>飛利浦質感衣架綠</td><td class="dim">STE1010/70</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">36</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">36</td><td class="gl"></td><td></td></tr></tbody></table><div class="table-gap">各賣場規格明細</div>
           <table class="dt fx"><colgroup><col style="width:165px"><col style="width:90px"><col style="width:72px"><col style="width:140px"><col style="width:124px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:98px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>商品／規格</th><th>狀態</th><th class="n" title="各料號可組數取最低">可組數</th><th class="gl">料號品名</th><th>料號</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數；「卡住」＝整組被這個料號限制">這料號可組</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody><tr class="status-erp_missing"><td class="pname"><b>DST2010/20</b><span class="nm">DST2010/90 湖水綠</span><small>PID 29780104203</small></td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red">0</td><td class="gl">DST2010/90熨斗</td><td class="code">6814.G2010.146</td><td class="n red" title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n">0</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.D2010.146</b><br>暫定1/8到 貨量目前不確定</td></tr></tbody>
 <tbody><tr class="status-erp_missing"><td class="pname"><b>STH3020/13</b><span class="nm">丁香紫</span><small>PID 16103826964</small></td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red">0</td><td class="gl">STH3014/30掛燙紫</td><td class="code">6814.G3014.146</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">2</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n zero">1</td><td class="n">0</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-erp_missing"><td class="pname"><b>STH3020/13</b><span class="nm">丁香紫 - 雙入組</span><small>PID 16103826964</small></td><td><span class="chip norec-can" title="ERP 沒有蝦皮保留單 → 蝦皮出不了貨，可組數先算 0">無保留單</span><small>先算 0 組</small></td><td class="n st red">0</td><td class="gl">STH3014/30掛燙紫</td><td class="code">6814.G3014.146</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">2</td><td class="n " title="沒有蝦皮保留單，這是單獨查 ERP 的數字">0</td><td class="n ">2</td><td class="n">0</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>GC026/00</b><span class="nm">天空藍</span><small>PID 17303841107</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">12</td><td class="gl">GC026_00藍除毛機</td><td class="code">6814.G26L1.146</td><td class="n ">12</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">12</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>GC026/00</b><span class="nm">質感黑</span><small>PID 17303841107</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">17</td><td class="gl">GC026_80黑除毛機</td><td class="code">6814.G26K1.146</td><td class="n ">17</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">17</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname"><b>GC026/00</b><span class="nm">質感黑</span><small>PID 17303841107</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">14</td><td class="gl">GC026_80黑除毛機</td><td class="code">6814.G26K1.146</td><td class="n ">14</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">14</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>GCA2200/10</b><span class="nm">單機</span><small>PID 23728485037</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">17</td><td class="gl">GCA2200除毛球標</td><td class="code">6814.A2200.146</td><td class="n ">17</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">17</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.G2200.146</b><br>1/5 到 200</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>GCA2200_會員專享賣場</b><small>PID 26368513206</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">17</td><td class="gl">GCA2200除毛球標</td><td class="code">6814.A2200.146</td><td class="n ">17</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">17</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.G2200.146</b><br>1/5 到 200</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname" rowspan="2"><b>STE1010/70</b><small>PID 26411094679</small></td><td rowspan="2"><span class="chip chip-low">低於 40</span></td><td class="n st yel" rowspan="2">18</td><td class="gl">STE1010/70掛燙機</td><td class="code">6814.G1010.146</td><td class="n ">18</td><td class="n hy">9</td><td class="n zero">1</td><td class="n yel"><small>卡住</small> 18</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="gl">飛利浦質感衣架綠</td><td class="code">6800.DA317.146</td><td class="n ">36</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">36</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>STH5030/80</b><small>PID 27772927031</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">32</td><td class="gl">STH5030掛燙機標</td><td class="code">6814.A5030.146</td><td class="n ">32</td><td class="n hy">2</td><td class="n zero">1</td><td class="n">32</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.S5030.146</b><br>1/5 到 650</td></tr></tbody></table>
+<tbody><tr class="status-low_stock"><td class="pname"><b>STH5030/80</b><small>PID 27772927031</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">30</td><td class="gl">STH5030掛燙機標</td><td class="code">6814.A5030.146</td><td class="n ">30</td><td class="n hy">2</td><td class="n zero">1</td><td class="n">30</td><td colspan="2" class="gl sm" title="型號相同、料號不同，沒有合併計算">同型號另一料號<br><b>6814.S5030.146</b><br>1/5 到 650</td></tr></tbody></table>
         </section>
 <section class="content-panel" data-cat="FY" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-FY">FY</span>
             <span class="panel-count">14 個預警 · 14 個料號不足</span>
           </div>
-          <table class="dt fx"><colgroup><col style="width:126px"><col style="width:180px"><col style="width:215px"><col style="width:96px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:72px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>不足的料號</th><th>品名</th><th>用在哪些賣場</th><th>狀態</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數">可組數</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody class="flat"><tr><td class="code">6840.P2422.146</td><td>FY2422HEPA濾網P</td><td class="dim">FY2422/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">2</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">2</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P1410.146</td><td>FY1410HEPA濾網P</td><td class="dim">FY1410/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">3</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">3</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P3110.146</td><td>FY3110/00濾網P</td><td class="dim">FY3110/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">7</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">7</td><td class="n gl ar" title="1/5 到 30" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 30" data-sort="30">30</td></tr><tr><td class="code">6840.P4440.146</td><td>FY4440複合濾網P</td><td class="dim">FY4440/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">7</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">7</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P4200.146</td><td>FY4200/30濾網P</td><td class="dim">FY4200/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">13</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">13</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6840.P0611.146</td><td>FY0611 HEPA濾網P</td><td class="dim">FY0611/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">14</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">14</td><td class="n gl ar" title="1/5 到 90" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 90" data-sort="90">90</td></tr><tr><td class="code">6840.P1120.146</td><td>FY1120/00濾網P</td><td class="dim">FY1120/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">20</td><td class="n ">14</td><td class="n zero">1</td><td class="n yel">20</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P0910.146</td><td>FY0910/30濾網P</td><td class="dim">FY0910/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">21</td><td class="n ">15</td><td class="n zero">1</td><td class="n yel">21</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P3200.146</td><td>FY3200/30濾網P</td><td class="dim">FY3200/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">26</td><td class="n hy">9</td><td class="n zero">1</td><td class="n yel">26</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P0900.146</td><td>FY0900複合濾網P</td><td class="dim">FY0900</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">27</td><td class="n hy">1</td><td class="n zero">1</td><td class="n yel">27</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6840.P1700.146</td><td>FY1700複合濾網P</td><td class="dim">FY1700/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">28</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">28</td><td class="n gl ar" title="1/5 到 150" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 150" data-sort="150">150</td></tr><tr><td class="code">6840.P2180.146</td><td>FY2180複合濾網P</td><td class="dim">FY2180/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">28</td><td class="n hy">1</td><td class="n zero">1</td><td class="n yel">28</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P3129.146</td><td>FY3129複合濾網P</td><td class="dim">FY3129/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">34</td><td class="n ">31</td><td class="n zero">1</td><td class="n yel">34</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6840.P3430.146</td><td>FY3430複合濾網P</td><td class="dim">FY3430/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">38</td><td class="n ">24</td><td class="n zero">1</td><td class="n yel">38</td><td class="gl"></td><td></td></tr></tbody></table><div class="table-gap">各賣場規格明細</div>
+          <table class="dt fx"><colgroup><col style="width:126px"><col style="width:180px"><col style="width:215px"><col style="width:96px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:72px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>不足的料號</th><th>品名</th><th>用在哪些賣場</th><th>狀態</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數">可組數</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody class="flat"><tr><td class="code">6840.P2422.146</td><td>FY2422HEPA濾網P</td><td class="dim">FY2422/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">2</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">2</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P1410.146</td><td>FY1410HEPA濾網P</td><td class="dim">FY1410/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">3</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">3</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P3110.146</td><td>FY3110/00濾網P</td><td class="dim">FY3110/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">7</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">7</td><td class="n gl ar" title="1/5 到 30" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 30" data-sort="30">30</td></tr><tr><td class="code">6840.P4440.146</td><td>FY4440複合濾網P</td><td class="dim">FY4440/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">7</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">7</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P4200.146</td><td>FY4200/30濾網P</td><td class="dim">FY4200/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">12</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">12</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr><tr><td class="code">6840.P0611.146</td><td>FY0611 HEPA濾網P</td><td class="dim">FY0611/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">14</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">14</td><td class="n gl ar" title="1/5 到 90" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 90" data-sort="90">90</td></tr><tr><td class="code">6840.P1120.146</td><td>FY1120/00濾網P</td><td class="dim">FY1120/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">17</td><td class="n ">14</td><td class="n zero">1</td><td class="n yel">17</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P0910.146</td><td>FY0910/30濾網P</td><td class="dim">FY0910/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">21</td><td class="n ">15</td><td class="n zero">1</td><td class="n yel">21</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P3200.146</td><td>FY3200/30濾網P</td><td class="dim">FY3200/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">26</td><td class="n hy">9</td><td class="n zero">1</td><td class="n yel">26</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P0900.146</td><td>FY0900複合濾網P</td><td class="dim">FY0900</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">27</td><td class="n hy">1</td><td class="n zero">1</td><td class="n yel">27</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6840.P2180.146</td><td>FY2180複合濾網P</td><td class="dim">FY2180/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">27</td><td class="n hy">1</td><td class="n zero">1</td><td class="n yel">27</td><td class="gl"></td><td></td></tr><tr><td class="code">6840.P1700.146</td><td>FY1700複合濾網P</td><td class="dim">FY1700/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">28</td><td class="n hr">0</td><td class="n zero">1</td><td class="n yel">28</td><td class="n gl ar" title="1/5 到 150" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 150" data-sort="150">150</td></tr><tr><td class="code">6840.P3129.146</td><td>FY3129複合濾網P</td><td class="dim">FY3129/00</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">34</td><td class="n ">31</td><td class="n zero">1</td><td class="n yel">34</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr><tr><td class="code">6840.P3430.146</td><td>FY3430複合濾網P</td><td class="dim">FY3430/30</td><td><span class="chip chip-low">低於 40</span></td><td class="n ">37</td><td class="n ">24</td><td class="n zero">1</td><td class="n yel">37</td><td class="gl"></td><td></td></tr></tbody></table><div class="table-gap">各賣場規格明細</div>
           <table class="dt fx"><colgroup><col style="width:165px"><col style="width:90px"><col style="width:72px"><col style="width:140px"><col style="width:124px"><col style="width:72px"><col style="width:72px"><col style="width:84px"><col style="width:98px"><col style="width:84px"><col style="width:84px"></colgroup><thead><tr><th>商品／規格</th><th>狀態</th><th class="n" title="各料號可組數取最低">可組數</th><th class="gl">料號品名</th><th>料號</th><th class="n" title="ERP 倉庫目前庫存">總庫存</th><th class="n" title="ERP 01 倉可用＝蝦皮還能再加的保留量；紅＝0、黃＝1–10">可保留</th><th class="n" title="一組要用幾件">每組件數</th><th class="n" title="總庫存÷每組件數；「卡住」＝整組被這個料號限制">這料號可組</th><th class="n gl" title="補貨人員的到貨檔，只供參考，沒有加進總庫存">到貨日期</th><th class="n">到貨數量</th></tr></thead><tbody><tr class="status-low_stock"><td class="pname"><b>FY2422/30</b><small>PID 23677048636</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">2</td><td class="gl">FY2422HEPA濾網P</td><td class="code">6840.P2422.146</td><td class="n ">2</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">2</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY1410/30</b><small>PID 14137250321</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">3</td><td class="gl">FY1410HEPA濾網P</td><td class="code">6840.P1410.146</td><td class="n ">3</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">3</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY3110/00</b><small>PID 40362238316</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">7</td><td class="gl">FY3110/00濾網P</td><td class="code">6840.P3110.146</td><td class="n ">7</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">7</td><td class="n gl ar" title="1/5 到 30" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 30" data-sort="30">30</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY4440/30</b><small>PID 13192674122</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">7</td><td class="gl">FY4440複合濾網P</td><td class="code">6840.P4440.146</td><td class="n ">7</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">7</td><td class="gl"></td><td></td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>FY4200/30</b><small>PID 24793423840</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">13</td><td class="gl">FY4200/30濾網P</td><td class="code">6840.P4200.146</td><td class="n ">13</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">13</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname"><b>FY4200/30</b><small>PID 24793423840</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">12</td><td class="gl">FY4200/30濾網P</td><td class="code">6840.P4200.146</td><td class="n ">12</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">12</td><td colspan="2" class="gl rm">暫定1/8到 貨量目前不確定</td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY0611/30</b><small>PID 22068833660</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">14</td><td class="gl">FY0611 HEPA濾網P</td><td class="code">6840.P0611.146</td><td class="n ">14</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">14</td><td class="n gl ar" title="1/5 到 90" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 90" data-sort="90">90</td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>FY1120/00</b><small>PID 28632346720</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">20</td><td class="gl">FY1120/00濾網P</td><td class="code">6840.P1120.146</td><td class="n ">20</td><td class="n ">14</td><td class="n zero">1</td><td class="n">20</td><td class="gl"></td><td></td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname"><b>FY1120/00</b><small>PID 28632346720</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">17</td><td class="gl">FY1120/00濾網P</td><td class="code">6840.P1120.146</td><td class="n ">17</td><td class="n ">14</td><td class="n zero">1</td><td class="n">17</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY0910/30</b><small>PID 27681675198</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">21</td><td class="gl">FY0910/30濾網P</td><td class="code">6840.P0910.146</td><td class="n ">21</td><td class="n ">15</td><td class="n zero">1</td><td class="n">21</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY3200/30</b><small>PID 25043408100</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">26</td><td class="gl">FY3200/30濾網P</td><td class="code">6840.P3200.146</td><td class="n ">26</td><td class="n hy">9</td><td class="n zero">1</td><td class="n">26</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY0900</b><small>PID 40467384345</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">27</td><td class="gl">FY0900複合濾網P</td><td class="code">6840.P0900.146</td><td class="n ">27</td><td class="n hy">1</td><td class="n zero">1</td><td class="n">27</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr></tbody>
+<tbody><tr class="status-low_stock"><td class="pname"><b>FY2180/30</b><small>PID 21182099590</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">27</td><td class="gl">FY2180複合濾網P</td><td class="code">6840.P2180.146</td><td class="n ">27</td><td class="n hy">1</td><td class="n zero">1</td><td class="n">27</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY1700/30</b><small>PID 22925827632</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">28</td><td class="gl">FY1700複合濾網P</td><td class="code">6840.P1700.146</td><td class="n ">28</td><td class="n hr">0</td><td class="n zero">1</td><td class="n">28</td><td class="n gl ar" title="1/5 到 150" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 150" data-sort="150">150</td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>FY2180/30</b><small>PID 21182099590</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">28</td><td class="gl">FY2180複合濾網P</td><td class="code">6840.P2180.146</td><td class="n ">28</td><td class="n hy">1</td><td class="n zero">1</td><td class="n">28</td><td class="gl"></td><td></td></tr></tbody>
 <tbody><tr class="status-low_stock"><td class="pname"><b>FY3129/00</b><small>PID 24271532220</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">34</td><td class="gl">FY3129複合濾網P</td><td class="code">6840.P3129.146</td><td class="n ">34</td><td class="n ">31</td><td class="n zero">1</td><td class="n">34</td><td class="n gl ar" title="1/5 到 100" data-sort="20270105">1/5</td><td class="n ar" title="1/5 到 100" data-sort="100">100</td></tr></tbody>
-<tbody><tr class="status-low_stock"><td class="pname"><b>FY3430/30</b><small>PID 13477935732</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">38</td><td class="gl">FY3430複合濾網P</td><td class="code">6840.P3430.146</td><td class="n ">38</td><td class="n ">24</td><td class="n zero">1</td><td class="n">38</td><td class="gl"></td><td></td></tr></tbody></table>
+<tbody><tr class="status-low_stock"><td class="pname"><b>FY3430/30</b><small>PID 13477935732</small></td><td><span class="chip chip-low">低於 40</span></td><td class="n st yel">37</td><td class="gl">FY3430複合濾網P</td><td class="code">6840.P3430.146</td><td class="n ">37</td><td class="n ">24</td><td class="n zero">1</td><td class="n">37</td><td class="gl"></td><td></td></tr></tbody></table>
         </section>
 <section class="content-panel" data-cat="GIFT" hidden>
           <div class="panel-header">
@@ -368,7 +369,7 @@
         </section><section class="content-panel" data-cat="hold-AIR" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-AIR">AIR</span>
-            <span class="panel-count">🟥 可保留量見底 6 · 🟨 偏低 6 · 可借貨 10 · 可移倉 2 · ERP 資料 2026-12-29 10:54 · 點列看明細</span>
+            <span class="panel-count">🟥 可保留量見底 6 · 🟨 偏低 6 · 可借貨 10 · 可移倉 2 · ERP 資料 2026-12-29 14:12 · 點列看明細</span>
           </div>
           <table class="dt">
             <thead><tr>
@@ -403,18 +404,18 @@
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6840.P4200.146</td>
               <td>FY4200/30濾網P<div class="muted" style="font-size:12px">飛利浦奈米級空氣清淨機濾網(AC4221適用)</div></td>
-              <td class="num">11</td>
+              <td class="num">10</td>
               <td class="num hr">0</td>
-              <td class="num">13</td>
+              <td class="num">12</td>
               <td class="num"><strong>2</strong></td><td class="others-sum">全聯 2</td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>13</strong></td></tr>
-                <tr><td>已預留</td><td class="num">13</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">11</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>12</strong></td></tr>
+                <tr><td>已預留</td><td class="num">12</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">10</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">2</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
@@ -571,18 +572,18 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6821.D3306.146</td>
               <td>DE3306/81除濕機<div class="muted" style="font-size:12px">16.5L抗敏除濕機-灰色 (DE3306/81)灰色</div></td>
-              <td class="num">59</td>
+              <td class="num">53</td>
               <td class="num hy">5</td>
-              <td class="num">136</td>
+              <td class="num">130</td>
               <td class="num"><strong>72</strong></td><td class="others-sum">全虹 62・Yahoo 10</td>
               <td class="num" title="E/S4 可用 0、Q/S3 可用 10">10</td>
               <td><span class="hold-tag tag-borrow">可借貨</span><span class="hold-tag tag-move">可移倉</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>136</strong></td></tr>
-                <tr><td>已預留</td><td class="num">131</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">59</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>130</strong></td></tr>
+                <tr><td>已預留</td><td class="num">125</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">53</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">72</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>5</strong></td></tr>
@@ -592,18 +593,18 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6841.A4221.146</td>
               <td>AC4221/81清淨機<div class="muted" style="font-size:12px">飛利浦奈米級空氣清淨機(AC4221/81)</div></td>
-              <td class="num">26</td>
+              <td class="num">25</td>
               <td class="num hy">5</td>
-              <td class="num">31</td>
+              <td class="num">30</td>
               <td class="num zero">0</td><td></td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-thin">無其他來源</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>31</strong></td></tr>
-                <tr><td>已預留</td><td class="num">26</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">26</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>30</strong></td></tr>
+                <tr><td>已預留</td><td class="num">25</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">25</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>5</strong></td></tr>
@@ -637,7 +638,7 @@
 <section class="content-panel" data-cat="hold-COF" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-COF">COF</span>
-            <span class="panel-count">🟥 可保留量見底 17 · 🟨 偏低 6 · 可借貨 13 · 可移倉 0 · ERP 資料 2026-12-29 10:54 · 點列看明細</span>
+            <span class="panel-count">🟥 可保留量見底 17 · 🟨 偏低 6 · 可借貨 13 · 可移倉 0 · ERP 資料 2026-12-29 14:12 · 點列看明細</span>
           </div>
           <table class="dt">
             <thead><tr>
@@ -1113,18 +1114,18 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6839.H7997.146</td>
               <td>HD7997/20咖啡機<div class="muted" style="font-size:12px">Philips 飛利浦手沖美式咖啡機 (HD7997/20)</div></td>
-              <td class="num">23</td>
+              <td class="num">22</td>
               <td class="num hy">9</td>
-              <td class="num">57</td>
+              <td class="num">56</td>
               <td class="num"><strong>25</strong></td><td class="others-sum">全聯 20・全家 5</td>
               <td class="num" title="U/R3 可用 0">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>57</strong></td></tr>
-                <tr><td>已預留</td><td class="num">48</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">23</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>56</strong></td></tr>
+                <tr><td>已預留</td><td class="num">47</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">22</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">25</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>9</strong></td></tr>
@@ -1137,7 +1138,7 @@
 <section class="content-panel" data-cat="hold-KA" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-KA">KA</span>
-            <span class="panel-count">🟥 可保留量見底 17 · 🟨 偏低 8 · 可借貨 9 · 可移倉 0 · ERP 資料 2026-12-29 10:54 · 點列看明細</span>
+            <span class="panel-count">🟥 可保留量見底 17 · 🟨 偏低 7 · 可借貨 9 · 可移倉 0 · ERP 資料 2026-12-29 14:12 · 點列看明細</span>
           </div>
           <table class="dt">
             <thead><tr>
@@ -1191,27 +1192,6 @@
               <div><h4>01 倉其他通路保留（借貨對象）</h4><div class="muted">01 倉沒有其他通路保留</div></div>
               <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
-              <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6831.H2195.146</td>
-              <td>HD2195萬用鍋<div class="muted" style="font-size:12px">飛利浦 雙重脈衝智慧萬用鍋/壓力鍋 HD2195/50 (金小萬)搭贈HD2779/或是HD2775/50</div></td>
-              <td class="num">1</td>
-              <td class="num hr">0</td>
-              <td class="num">1</td>
-              <td class="num zero">0</td><td></td>
-              <td class="num" title="無外倉">0</td>
-              <td><span class="hold-tag tag-none">真的沒貨</span></td>
-            </tr>
-            <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
-              <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>1</strong></td></tr>
-                <tr><td>已預留</td><td class="num">1</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">1</td></tr>
-                <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
-                <tr><td>已揀</td><td class="num">0</td></tr>
-                <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
-              </tbody></table></div>
-              <div><h4>01 倉其他通路保留（借貨對象）</h4><div class="muted">01 倉沒有其他通路保留</div></div>
-              <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
-            </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6831.H2210.146</td>
               <td>NA221/00氣炸鍋黑<div class="muted" style="font-size:12px">飛利浦透視海星氣炸鍋NA221/00(黑)</div></td>
               <td class="num">11</td>
@@ -1235,18 +1215,18 @@
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6831.H2616.146</td>
               <td>HD2616_70萬用鍋<div class="muted" style="font-size:12px">飛利浦雙重脈衝智慧萬用鍋HD2616/70</div></td>
-              <td class="num">23</td>
+              <td class="num">22</td>
               <td class="num hr">0</td>
-              <td class="num">26</td>
+              <td class="num">25</td>
               <td class="num"><strong>3</strong></td><td class="others-sum">全家 3</td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>26</strong></td></tr>
-                <tr><td>已預留</td><td class="num">26</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">23</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>25</strong></td></tr>
+                <tr><td>已預留</td><td class="num">25</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">22</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">3</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
@@ -1317,20 +1297,41 @@
               <div><h4>01 倉其他通路保留（借貨對象）</h4><table><thead><tr><th>理由說明</th><th class="num">數量</th><th>到期日</th></tr></thead><tbody><tr><td>7-11</td><td class="num">10</td><td>11/21/2027</td></tr></tbody></table></div>
               <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
+              <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6831.H5477.146</td>
+              <td>NA547_07氣炸鍋黑<div class="muted" style="font-size:12px">飛利浦星視界Plus透視蒸氣海星氣炸鍋7.2L(NA547/07)</div></td>
+              <td class="num">74</td>
+              <td class="num hr">0</td>
+              <td class="num">74</td>
+              <td class="num zero">0</td><td></td>
+              <td class="num" title="無外倉">0</td>
+              <td><span class="hold-tag tag-none">真的沒貨</span></td>
+            </tr>
+            <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
+              <div><h4>01 倉</h4><table><tbody>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>74</strong></td></tr>
+                <tr><td>已預留</td><td class="num">74</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">74</td></tr>
+                <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
+                <tr><td>已揀</td><td class="num">0</td></tr>
+                <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
+              </tbody></table></div>
+              <div><h4>01 倉其他通路保留（借貨對象）</h4><div class="muted">01 倉沒有其他通路保留</div></div>
+              <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
+            </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6832.A9389.146</td>
               <td>HD9389快煮壺標<div class="muted" style="font-size:12px">大智通ˍ飛利浦不鏽鋼快煮壺1.5L(HD9389/80)</div></td>
-              <td class="num">149</td>
+              <td class="num">145</td>
               <td class="num hr">0</td>
-              <td class="num">158</td>
+              <td class="num">154</td>
               <td class="num"><strong>9</strong></td><td class="others-sum">全家 9</td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>158</strong></td></tr>
-                <tr><td>已預留</td><td class="num">158</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">149</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>154</strong></td></tr>
+                <tr><td>已預留</td><td class="num">154</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">145</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">9</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
@@ -1344,7 +1345,7 @@
               <td class="num hr">0</td>
               <td class="num">10</td>
               <td class="num"><strong>1</strong></td><td class="others-sum">全家 1</td>
-              <td class="num" title="U/R3 可用 0">0</td>
+              <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
@@ -1357,7 +1358,7 @@
                 <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
               </tbody></table></div>
               <div><h4>01 倉其他通路保留（借貨對象）</h4><table><thead><tr><th>理由說明</th><th class="num">數量</th><th>到期日</th></tr></thead><tbody><tr><td>全家</td><td class="num">1</td><td>12/10/2027</td></tr></tbody></table></div>
-              <div><h4>外倉（移倉來源）</h4><table><thead><tr><th>部門/倉</th><th class="num">良品</th><th class="num">預留</th><th class="num">已揀</th><th class="num">可用</th></tr></thead><tbody><tr><td>U / R3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num"><strong>0</strong></td></tr></tbody></table></div>
+              <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6836.H2582.146</td>
               <td>HD2582/92烤麵包<div class="muted" style="font-size:12px">飛利浦 電子式智慧型厚片烤麵包機 黑(HD2582/92)</div></td>
@@ -1487,42 +1488,21 @@
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>7000.EC023.146</td>
               <td>HD2633食譜書<div class="muted" style="font-size:12px">HD2633_AIO 歐in萬專用食譜書DA00944</div></td>
-              <td class="num">37</td>
+              <td class="num">35</td>
               <td class="num hr">0</td>
-              <td class="num">37</td>
+              <td class="num">35</td>
               <td class="num zero">0</td><td></td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-none">真的沒貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>37</strong></td></tr>
-                <tr><td>已預留</td><td class="num">37</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">37</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>35</strong></td></tr>
+                <tr><td>已預留</td><td class="num">35</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">35</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
-              </tbody></table></div>
-              <div><h4>01 倉其他通路保留（借貨對象）</h4><div class="muted">01 倉沒有其他通路保留</div></div>
-              <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
-            </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
-              <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6831.H5477.146</td>
-              <td>NA547_07氣炸鍋黑<div class="muted" style="font-size:12px">飛利浦星視界Plus透視蒸氣海星氣炸鍋7.2L(NA547/07)</div></td>
-              <td class="num">74</td>
-              <td class="num hy">1</td>
-              <td class="num">75</td>
-              <td class="num zero">0</td><td></td>
-              <td class="num" title="無外倉">0</td>
-              <td><span class="hold-tag tag-thin">無其他來源</span></td>
-            </tr>
-            <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
-              <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>75</strong></td></tr>
-                <tr><td>已預留</td><td class="num">74</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">74</td></tr>
-                <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
-                <tr><td>已揀</td><td class="num">0</td></tr>
-                <tr><td>可用</td><td class="num"><strong>1</strong></td></tr>
               </tbody></table></div>
               <div><h4>01 倉其他通路保留（借貨對象）</h4><div class="muted">01 倉沒有其他通路保留</div></div>
               <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
@@ -1550,18 +1530,18 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>7000.EC011.146</td>
               <td>日正非基改黃豆<div class="muted" style="font-size:12px">青的農場非基改黃豆，效期：(1年)  2027/10/19</div></td>
-              <td class="num">78</td>
+              <td class="num">76</td>
               <td class="num hy">1</td>
-              <td class="num">79</td>
+              <td class="num">77</td>
               <td class="num zero">0</td><td></td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-thin">無其他來源</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>79</strong></td></tr>
-                <tr><td>已預留</td><td class="num">78</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">78</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>77</strong></td></tr>
+                <tr><td>已預留</td><td class="num">76</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">76</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>1</strong></td></tr>
@@ -1571,18 +1551,18 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>7000.SP005.146</td>
               <td>飛-陶瓷雪酪杯<div class="muted" style="font-size:12px">飛軒理提供-2025/04-陶瓷雪酪杯</div></td>
-              <td class="num">86</td>
+              <td class="num">85</td>
               <td class="num hy">1</td>
-              <td class="num">87</td>
+              <td class="num">86</td>
               <td class="num zero">0</td><td></td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-thin">無其他來源</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>87</strong></td></tr>
-                <tr><td>已預留</td><td class="num">86</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">86</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>86</strong></td></tr>
+                <tr><td>已預留</td><td class="num">85</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">85</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>1</strong></td></tr>
@@ -1617,7 +1597,7 @@
               <td class="num hy">3</td>
               <td class="num">14</td>
               <td class="num zero">0</td><td></td>
-              <td class="num" title="U/R3 可用 0">0</td>
+              <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-thin">無其他來源</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
@@ -1630,22 +1610,22 @@
                 <tr><td>可用</td><td class="num"><strong>3</strong></td></tr>
               </tbody></table></div>
               <div><h4>01 倉其他通路保留（借貨對象）</h4><div class="muted">01 倉沒有其他通路保留</div></div>
-              <div><h4>外倉（移倉來源）</h4><table><thead><tr><th>部門/倉</th><th class="num">良品</th><th class="num">預留</th><th class="num">已揀</th><th class="num">可用</th></tr></thead><tbody><tr><td>U / R3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num"><strong>0</strong></td></tr></tbody></table></div>
+              <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6835.H4990.146</td>
               <td>HD4990黑晶爐金<div class="muted" style="font-size:12px">飛利浦 黑晶爐HD4990/50 (香檳金)</div></td>
-              <td class="num">17</td>
+              <td class="num">16</td>
               <td class="num hy">5</td>
-              <td class="num">22</td>
+              <td class="num">21</td>
               <td class="num zero">0</td><td></td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-thin">無其他來源</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>22</strong></td></tr>
-                <tr><td>已預留</td><td class="num">17</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">17</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>21</strong></td></tr>
+                <tr><td>已預留</td><td class="num">16</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">16</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>5</strong></td></tr>
@@ -1655,18 +1635,18 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6831.H2633.146</td>
               <td>HD2633_80萬用鍋<div class="muted" style="font-size:12px">飛利浦雙重脈衝智慧萬用鍋HD2633/80</div></td>
-              <td class="num">28</td>
+              <td class="num">26</td>
               <td class="num hy">10</td>
-              <td class="num">39</td>
+              <td class="num">37</td>
               <td class="num"><strong>1</strong></td><td class="others-sum">7-11 1</td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>39</strong></td></tr>
-                <tr><td>已預留</td><td class="num">29</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">28</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>37</strong></td></tr>
+                <tr><td>已預留</td><td class="num">27</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">26</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">1</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>10</strong></td></tr>
@@ -1679,7 +1659,7 @@
 <section class="content-panel" data-cat="hold-GC" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-GC">GC</span>
-            <span class="panel-count">🟥 可保留量見底 8 · 🟨 偏低 5 · 可借貨 12 · 可移倉 1 · ERP 資料 2026-12-29 10:54 · 點列看明細</span>
+            <span class="panel-count">🟥 可保留量見底 9 · 🟨 偏低 4 · 可借貨 12 · 可移倉 1 · ERP 資料 2026-12-29 14:12 · 點列看明細</span>
           </div>
           <table class="dt">
             <thead><tr>
@@ -1733,6 +1713,27 @@
               <div><h4>01 倉其他通路保留（借貨對象）</h4><table><thead><tr><th>理由說明</th><th class="num">數量</th><th>到期日</th></tr></thead><tbody><tr><td>酷澎</td><td class="num">50</td><td>01/02/2027</td></tr><tr><td><span class="rsn-shopee">蝦皮</span></td><td class="num">22</td><td>12/31/2026</td></tr><tr><td><span class="rsn-shopee">蝦皮</span></td><td class="num">3</td><td>12/31/2026</td></tr><tr><td>全聯</td><td class="num">2</td><td>09/11/2027</td></tr><tr><td>全聯</td><td class="num">1</td><td>09/11/2027</td></tr></tbody></table></div>
               <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
+              <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6814.G1000.146</td>
+              <td>STH1000掛燙機<div class="muted" style="font-size:12px">飛利浦手持蒸氣迷你輕巧掛燙機 (STH1000/10)</div></td>
+              <td class="num">28</td>
+              <td class="num hr">0</td>
+              <td class="num">64</td>
+              <td class="num"><strong>36</strong></td><td class="others-sum"><span class="rsn-shopee" title="理由含「蝦皮」但非「蝦皮_」— 不是本賣場的預留">蝦皮 30</span>・酷澎 4・全聯 2</td>
+              <td class="num" title="無外倉">0</td>
+              <td><span class="hold-tag tag-borrow">可借貨</span></td>
+            </tr>
+            <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
+              <div><h4>01 倉</h4><table><tbody>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>64</strong></td></tr>
+                <tr><td>已預留</td><td class="num">64</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">28</td></tr>
+                <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">36</td></tr>
+                <tr><td>已揀</td><td class="num">0</td></tr>
+                <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
+              </tbody></table></div>
+              <div><h4>01 倉其他通路保留（借貨對象）</h4><table><thead><tr><th>理由說明</th><th class="num">數量</th><th>到期日</th></tr></thead><tbody><tr><td><span class="rsn-shopee">蝦皮</span></td><td class="num">30</td><td>12/31/2027</td></tr><tr><td>酷澎</td><td class="num">4</td><td>12/30/2026</td></tr><tr><td>全聯</td><td class="num">2</td><td>09/11/2027</td></tr></tbody></table></div>
+              <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
+            </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6814.G2200.146</td>
               <td>GCA2200除毛球機<div class="muted" style="font-size:12px">除毛球機 GCA2200/10</div></td>
               <td class="num">6</td>
@@ -1756,24 +1757,24 @@
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6814.G26K1.146</td>
               <td>GC026_80黑除毛機<div class="muted" style="font-size:12px">(最新款新國條)-電動除毛球機(黑/金)GC026/80</div></td>
-              <td class="num">15</td>
+              <td class="num">12</td>
               <td class="num hr">0</td>
-              <td class="num">17</td>
+              <td class="num">14</td>
               <td class="num"><strong>2</strong></td><td class="others-sum">全聯 2</td>
-              <td class="num" title="E/02 可用 0">0</td>
+              <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>17</strong></td></tr>
-                <tr><td>已預留</td><td class="num">17</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">15</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>14</strong></td></tr>
+                <tr><td>已預留</td><td class="num">14</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">12</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">2</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
               </tbody></table></div>
               <div><h4>01 倉其他通路保留（借貨對象）</h4><table><thead><tr><th>理由說明</th><th class="num">數量</th><th>到期日</th></tr></thead><tbody><tr><td>全聯</td><td class="num">2</td><td>09/11/2027</td></tr></tbody></table></div>
-              <div><h4>外倉（移倉來源）</h4><table><thead><tr><th>部門/倉</th><th class="num">良品</th><th class="num">預留</th><th class="num">已揀</th><th class="num">可用</th></tr></thead><tbody><tr><td>E / 02</td><td class="num">1</td><td class="num">0</td><td class="num">1</td><td class="num"><strong>0</strong></td></tr></tbody></table></div>
+              <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6814.G26L1.146</td>
               <td>GC026_00藍除毛機<div class="muted" style="font-size:12px">(最新款新國條)-飛利浦 電池式電動除毛球機天空藍(GC026/00)</div></td>
@@ -1861,44 +1862,23 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6814.A5030.146</td>
               <td>STH5030掛燙機標<div class="muted" style="font-size:12px">大智通_飛利浦 手持蒸氣時尚多漾掛燙機(STH5030/80)</div></td>
-              <td class="num">10</td>
+              <td class="num">8</td>
               <td class="num hy">2</td>
-              <td class="num">32</td>
+              <td class="num">30</td>
               <td class="num"><strong>20</strong></td><td class="others-sum"><span class="rsn-shopee" title="理由含「蝦皮」但非「蝦皮_」— 不是本賣場的預留">蝦皮直營 11</span>・7-11 9</td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>32</strong></td></tr>
-                <tr><td>已預留</td><td class="num">30</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">10</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>30</strong></td></tr>
+                <tr><td>已預留</td><td class="num">28</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">8</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">20</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>2</strong></td></tr>
               </tbody></table></div>
               <div><h4>01 倉其他通路保留（借貨對象）</h4><table><thead><tr><th>理由說明</th><th class="num">數量</th><th>到期日</th></tr></thead><tbody><tr><td><span class="rsn-shopee">蝦皮直營</span></td><td class="num">11</td><td>12/31/2027</td></tr><tr><td>7-11</td><td class="num">9</td><td>12/31/2026</td></tr></tbody></table></div>
-              <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
-            </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
-              <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6814.G1000.146</td>
-              <td>STH1000掛燙機<div class="muted" style="font-size:12px">飛利浦手持蒸氣迷你輕巧掛燙機 (STH1000/10)</div></td>
-              <td class="num">25</td>
-              <td class="num hy">4</td>
-              <td class="num">65</td>
-              <td class="num"><strong>36</strong></td><td class="others-sum"><span class="rsn-shopee" title="理由含「蝦皮」但非「蝦皮_」— 不是本賣場的預留">蝦皮 30</span>・酷澎 4・全聯 2</td>
-              <td class="num" title="無外倉">0</td>
-              <td><span class="hold-tag tag-borrow">可借貨</span></td>
-            </tr>
-            <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
-              <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>65</strong></td></tr>
-                <tr><td>已預留</td><td class="num">61</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">25</td></tr>
-                <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">36</td></tr>
-                <tr><td>已揀</td><td class="num">0</td></tr>
-                <tr><td>可用</td><td class="num"><strong>4</strong></td></tr>
-              </tbody></table></div>
-              <div><h4>01 倉其他通路保留（借貨對象）</h4><table><thead><tr><th>理由說明</th><th class="num">數量</th><th>到期日</th></tr></thead><tbody><tr><td><span class="rsn-shopee">蝦皮</span></td><td class="num">30</td><td>12/31/2027</td></tr><tr><td>酷澎</td><td class="num">4</td><td>12/30/2026</td></tr><tr><td>全聯</td><td class="num">2</td><td>09/11/2027</td></tr></tbody></table></div>
               <div><h4>外倉（移倉來源）</h4><div class="muted">沒有外倉庫存</div></div>
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6814.G6010.146</td>
@@ -1969,7 +1949,7 @@
 <section class="content-panel" data-cat="hold-FY" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-FY">FY</span>
-            <span class="panel-count">🟥 可保留量見底 9 · 🟨 偏低 5 · 可借貨 10 · 可移倉 0 · ERP 資料 2026-12-29 10:54 · 點列看明細</span>
+            <span class="panel-count">🟥 可保留量見底 9 · 🟨 偏低 5 · 可借貨 10 · 可移倉 0 · ERP 資料 2026-12-29 14:12 · 點列看明細</span>
           </div>
           <table class="dt">
             <thead><tr>
@@ -2193,18 +2173,18 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6840.P2180.146</td>
               <td>FY2180複合濾網P<div class="muted" style="font-size:12px">飛利浦活性碳HEPA濾網 FY2180/30</div></td>
-              <td class="num">25</td>
+              <td class="num">24</td>
               <td class="num hy">1</td>
-              <td class="num">28</td>
+              <td class="num">27</td>
               <td class="num"><strong>2</strong></td><td class="others-sum">momo 2</td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-borrow">可借貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>28</strong></td></tr>
-                <tr><td>已預留</td><td class="num">27</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">25</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>27</strong></td></tr>
+                <tr><td>已預留</td><td class="num">26</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">24</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">2</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>1</strong></td></tr>
@@ -2235,18 +2215,18 @@
             </div></td></tr><tr class="hold-main hold-row-yellow" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6840.F4200.146</td>
               <td>FY4200/30濾網<div class="muted" style="font-size:12px">飛利浦奈米級空氣清淨機濾網(AC4221適用)</div></td>
-              <td class="num">23</td>
+              <td class="num">22</td>
               <td class="num hy">7</td>
-              <td class="num">30</td>
+              <td class="num">29</td>
               <td class="num zero">0</td><td></td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-thin">無其他來源</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>30</strong></td></tr>
-                <tr><td>已預留</td><td class="num">23</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">23</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>29</strong></td></tr>
+                <tr><td>已預留</td><td class="num">22</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">22</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>7</strong></td></tr>
@@ -2280,7 +2260,7 @@
 <section class="content-panel" data-cat="hold-GIFT" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-GIFT">GIFT</span>
-            <span class="panel-count">🟥 可保留量見底 16 · 🟨 偏低 3 · 可借貨 4 · 可移倉 0 · ERP 資料 2026-12-29 10:54 · 點列看明細</span>
+            <span class="panel-count">🟥 可保留量見底 16 · 🟨 偏低 3 · 可借貨 4 · 可移倉 0 · ERP 資料 2026-12-29 14:12 · 點列看明細</span>
           </div>
           <table class="dt">
             <thead><tr>
@@ -2441,18 +2421,18 @@
             </div></td></tr><tr class="hold-main hold-row-red" onclick="var d=this.nextElementSibling;d.hidden=!d.hidden;this.querySelector('.caret').textContent=d.hidden?'▸':'▾'">
               <td class="code" style="white-space:nowrap"><span class="caret">▸</span>6830.H2779.146</td>
               <td>HD2779內鍋<div class="muted" style="font-size:12px">飛利浦 智慧萬用鍋專用不鏽鋼內鍋 HD2779 只適用於HD2195</div></td>
-              <td class="num">8</td>
+              <td class="num">7</td>
               <td class="num hr">0</td>
-              <td class="num">8</td>
+              <td class="num">7</td>
               <td class="num zero">0</td><td></td>
               <td class="num" title="無外倉">0</td>
               <td><span class="hold-tag tag-none">真的沒貨</span></td>
             </tr>
             <tr class="hold-detail" hidden><td colspan="9"><div class="hold-dgrid">
               <div><h4>01 倉</h4><table><tbody>
-                <tr><td>良品（總庫存）</td><td class="num"><strong>8</strong></td></tr>
-                <tr><td>已預留</td><td class="num">8</td></tr>
-                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">8</td></tr>
+                <tr><td>良品（總庫存）</td><td class="num"><strong>7</strong></td></tr>
+                <tr><td>已預留</td><td class="num">7</td></tr>
+                <tr><td class="muted">　蝦皮_（本賣場）</td><td class="num muted">7</td></tr>
                 <tr><td class="muted">　其他（含蝦皮直營等）</td><td class="num muted">0</td></tr>
                 <tr><td>已揀</td><td class="num">0</td></tr>
                 <tr><td>可用</td><td class="num"><strong>0</strong></td></tr>
@@ -2696,7 +2676,7 @@
 <section class="content-panel" data-cat="hold-其他" hidden>
           <div class="panel-header">
             <span class="cat-tag cat-其他">其他</span>
-            <span class="panel-count">🟥 可保留量見底 1 · 🟨 偏低 2 · 可借貨 0 · 可移倉 0 · ERP 資料 2026-12-29 10:54 · 點列看明細</span>
+            <span class="panel-count">🟥 可保留量見底 1 · 🟨 偏低 2 · 可借貨 0 · 可移倉 0 · ERP 資料 2026-12-29 14:12 · 點列看明細</span>
           </div>
           <table class="dt">
             <thead><tr>
